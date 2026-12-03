@@ -1,0 +1,4 @@
+# Mark generated files here so they don't pollute git reviews
+
+package-lock.json       linguist-generated=true
+./src/**/public/*.js    linguist-generated=true
