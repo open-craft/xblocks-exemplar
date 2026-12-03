@@ -11446,9 +11446,9 @@ var ds = [
 	}, c), /*#__PURE__*/ R.createElement("div", z({ className: "arrow" }, s)), /*#__PURE__*/ R.createElement("div", { className: n + "-inner" }, o));
 });
 ps.defaultProps = fs, ps.displayName = "Tooltip";
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/utils/newId.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/utils/newId.js
 var ms = 0, hs = (e = "id") => (ms += 1, `${e}${ms}`);
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Icon/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Icon/index.js
 function gs({ src: e, id: t, className: n, hidden: r = !0, screenReaderText: i, svgAttrs: a = {}, size: o, ...s }) {
 	if (e) {
 		let r = a["aria-label"] || a["aria-labelledby"], c = { ...a };
@@ -11468,7 +11468,7 @@ function gs({ src: e, id: t, className: n, hidden: r = !0, screenReaderText: i, 
 		"aria-hidden": r
 	}), i && /*#__PURE__*/ R.createElement("span", { className: "sr-only" }, i));
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/icons/es5/Cancel.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/icons/es5/Cancel.js
 var _s = (e) => /*#__PURE__*/ R.createElement("svg", {
 	width: 24,
 	height: 24,
@@ -11551,7 +11551,7 @@ var _s = (e) => /*#__PURE__*/ R.createElement("svg", {
 	d: "M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z",
 	fill: "currentColor"
 }));
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Overlay/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Overlay/index.js
 function Ts({ defaultShow: e = !1, popperConfig: t = {}, trigger: n = ["hover", "focus"], ...r }) {
 	return /*#__PURE__*/ R.createElement(cs, {
 		defaultShow: e,
@@ -11560,7 +11560,7 @@ function Ts({ defaultShow: e = !1, popperConfig: t = {}, trigger: n = ["hover", 
 		...r
 	}, r.children);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Tooltip/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Tooltip/index.js
 var Es = /*#__PURE__*/ R.forwardRef(({ children: e, variant: t, placement: n = "right", bsPrefix: r = "tooltip", ...i }, a) => /*#__PURE__*/ R.createElement(ps, {
 	...i,
 	placement: n,
@@ -13742,7 +13742,7 @@ function Cc({ children: e, controlId: t, isInvalid: n, isValid: r, size: i }) {
 	};
 	return /*#__PURE__*/ R.createElement(bc.Provider, { value: f }, e);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/constants.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/constants.js
 var wc = {
 	SMALL: "sm",
 	LARGE: "lg"
@@ -13807,7 +13807,7 @@ kc.propTypes = {
 	className: void 0,
 	muted: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlFeedback.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlFeedback.js
 function Ac({ children: e, ...t }) {
 	let { getDescriptorProps: n, isInvalid: r, isValid: i } = xc(), a = n(t), o = (0, V.default)("pgn__form-control-description", t.className), s = t.type || Dc({
 		isInvalid: r,
@@ -13841,7 +13841,7 @@ Ac.propTypes = {
 	className: void 0,
 	muted: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlFloatingLabel.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlFloatingLabel.js
 function jc({ children: e }) {
 	let { controlId: t } = xc();
 	return /*#__PURE__*/ R.createElement("div", { className: "pgn__form-control-floating-label" }, /*#__PURE__*/ R.createElement("div", { className: "pgn__form-control-floating-label-content" }, /*#__PURE__*/ R.createElement("label", {
@@ -13850,7 +13850,7 @@ function jc({ children: e }) {
 	}, e)));
 }
 jc.propTypes = { children: W.default.node.isRequired };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlDecorator.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlDecorator.js
 function Mc({ children: e, location: t }) {
 	return /*#__PURE__*/ R.createElement("div", { className: `pgn__form-control-decorator pgn__form-control-decorator-${t}` }, e);
 }
@@ -13858,7 +13858,7 @@ Mc.propTypes = {
 	children: W.default.node.isRequired,
 	location: W.default.oneOf(["leading", "trailing"])
 }, Mc.defaultProps = { location: "leading" };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlDecoratorGroup.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlDecoratorGroup.js
 function Nc({ children: e, leadingElement: t, trailingElement: n, floatingLabel: r, className: i, ...a }) {
 	let o = xc(a), s = a.size || o.size;
 	return /*#__PURE__*/ R.createElement("div", {
@@ -13888,7 +13888,7 @@ Nc.propTypes = {
 	className: void 0,
 	size: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControl.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControl.js
 var Pc = /*#__PURE__*/ R.forwardRef(({ as: e, className: t, controlClassName: n, leadingElement: r, trailingElement: i, floatingLabel: a, autoResize: o, onChange: s, inputMask: c, ...l }, u) => {
 	let { isInvalid: d, isValid: f, getControlProps: p, ...m } = xc(), h = R.useRef(), g = u || h, _ = l.size || m.size, [v, y] = _c({
 		defaultValue: l.defaultValue,
@@ -13962,7 +13962,7 @@ Pc.Feedback = Ac, Pc.Description = Ac, Pc.propTypes = {
 	autoResize: !1,
 	inputMask: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormLabel.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormLabel.js
 function Fc({ children: e, isInline: t = !1, ...n }) {
 	let { size: r, isControlGroup: i, getLabelProps: a } = xc(), o = (0, V.default)("pgn__form-label", {
 		"pgn__form-label-inline": t,
@@ -13974,7 +13974,7 @@ function Fc({ children: e, isInline: t = !1, ...n }) {
 	}), c = i ? "p" : "label";
 	return /*#__PURE__*/ R.createElement(c, s, e);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormGroup.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormGroup.js
 function Ic({ children: e, controlId: t, isInvalid: n = !1, isValid: r = !1, size: i, as: a, ...o }) {
 	return /*#__PURE__*/ R.createElement(a ?? "div", {
 		...o,
@@ -14029,7 +14029,7 @@ zc.propTypes = {
 	value: void 0,
 	defaultValue: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormRadio.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormRadio.js
 var Bc = /*#__PURE__*/ R.forwardRef((e, t) => {
 	let { getControlProps: n } = xc(), { getRadioControlProps: r, hasRadioSetProvider: i } = Rc(), a = n({
 		...e,
@@ -14075,7 +14075,7 @@ Vc.propTypes = {
 	isValid: !1,
 	disabled: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlSet.js
 function Hc({ as: e, className: t, isInline: n, children: r, ...i }) {
 	return /*#__PURE__*/ R.createElement(e, {
 		className: (0, V.default)(t, {
@@ -14096,7 +14096,7 @@ Hc.propTypes = {
 	isInline: !1,
 	children: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormRadioSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormRadioSet.js
 function Uc({ children: e, name: t, value: n, defaultValue: r, isInline: i, onChange: a, onFocus: o, onBlur: s, ...c }) {
 	let { getControlProps: l, useSetIsControlGroupEffect: u } = xc();
 	u(!0);
@@ -14158,7 +14158,7 @@ function Jc(e, t, n) {
 	}
 	return Kc(r);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/utils/propTypes/utils.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/utils/propTypes/utils.js
 var Yc = (e, t, n) => ((r, i, a, ...o) => t(r) && r[i] === void 0 ? /* @__PURE__ */ Error(`${a}: ${i} is required when ${n}`) : e(r, i, a, ...o)), Xc = (e, t) => t.every((t) => e[t] !== void 0), Zc = (e, t) => Yc(e, (e) => Array.isArray(t) ? Xc(e, t) : e[t] === !0, `${t} ${Array.isArray(t) ? "are defined" : "is truthy"}`), Qc = (e, t) => Yc(e, (e) => !e[t], `not ${t}`), $c = /*#__PURE__*/ R.forwardRef(({ className: e, screenReaderText: t, ...n }, r) => {
 	let i = {
 		...n,
@@ -14170,7 +14170,7 @@ var Yc = (e, t, n) => ((r, i, a, ...o) => t(r) && r[i] === void 0 ? /* @__PURE__
 		ref: r
 	}, t && /*#__PURE__*/ R.createElement("span", { className: "sr-only" }, t));
 });
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/hooks/useArrowKeyNavigationHook.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/hooks/useArrowKeyNavigationHook.js
 function el({ event: e, currentIndex: t, activeElement: n }) {
 	t !== -1 && (n.click(), e.preventDefault());
 }
@@ -14220,7 +14220,7 @@ function rl(e = {}) {
 		return document.addEventListener("keydown", e), () => document.removeEventListener("keydown", e);
 	}, [n, t]), r;
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/messages.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/messages.js
 var il = xn({
 	iconButtonOpened: {
 		id: "pgn.FormAutosuggest.iconButtonOpened",
@@ -14405,7 +14405,7 @@ al.defaultProps = {
 	children: W.default.node,
 	screenReaderText: W.default.string
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Menu/MenuItem.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Menu/MenuItem.js
 function ol({ as: e = "button", children: t, defaultSelected: n = !1, iconAfter: r, iconBefore: i, ...a }) {
 	let o = (0, V.default)(a.className, "pgn__menu-item");
 	return /*#__PURE__*/ (0, R.createElement)(e, {
@@ -14419,7 +14419,7 @@ function ol({ as: e = "button", children: t, defaultSelected: n = !1, iconAfter:
 		src: r
 	})));
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormAutosuggestOption.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormAutosuggestOption.js
 function sl({ children: e, className: t, onClick: n, ...r }) {
 	return /*#__PURE__*/ R.createElement(ol, {
 		as: "li",
@@ -14484,7 +14484,7 @@ ul.propTypes = {
 	value: void 0,
 	defaultValue: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormCheckbox.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormCheckbox.js
 var dl = /*#__PURE__*/ R.forwardRef(({ isIndeterminate: e, ...t }, n) => {
 	let { getCheckboxControlProps: r, hasCheckboxSetProvider: i } = ll(), a = R.useRef(), o = n || a, { getControlProps: s } = xc(), c = s({
 		...t,
@@ -14554,7 +14554,7 @@ fl.propTypes = {
 	floatLabelLeft: !1,
 	disabled: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormSwitch.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormSwitch.js
 var pl = /*#__PURE__*/ R.forwardRef(({ isIndeterminate: e, ...t }, n) => {
 	let r = R.useRef(), i = n || r, { getControlProps: a } = xc(), o = a({
 		...t,
@@ -14597,7 +14597,7 @@ ml.propTypes = {
 	helperText: void 0,
 	floatLabelLeft: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormCheckboxSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormCheckboxSet.js
 function hl({ children: e, name: t, value: n, defaultValue: r, isInline: i, onChange: a, onFocus: o, onBlur: s, ...c }) {
 	let { getControlProps: l, useSetIsControlGroupEffect: u } = xc();
 	u(!0);
@@ -14634,10 +14634,10 @@ hl.propTypes = {
 	onFocus: void 0,
 	onBlur: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormSwitchSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormSwitchSet.js
 var gl = hl, Q = Go;
 Q.Control = Pc, Q.Radio = Vc, Q.RadioSet = Uc, Q.Autosuggest = al, Q.AutosuggestOption = sl, Q.Checkbox = fl, Q.CheckboxSet = hl, Q.Switch = ml, Q.SwitchSet = gl, Q.Label = Fc, Q.Group = Ic, Q.Text = kc;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Stack/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Stack/index.js
 var _l = /*#__PURE__*/ (0, R.forwardRef)(({ direction: e = "vertical", gap: t = 0, reversed: n = !1, children: r, className: i, ...a }, o) => /*#__PURE__*/ R.createElement("div", {
 	ref: o,
 	className: (0, V.default)(e === "horizontal" ? "pgn__hstack" : "pgn__vstack", t ? `pgn__stack-gap--${t}` : "", n ? "pgn__stack-reversed" : "", i),
@@ -14681,7 +14681,7 @@ function yl(e, t, n) {
 	}
 	return r;
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardBody.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardBody.js
 var bl = /*#__PURE__*/ R.forwardRef(({ className: e, children: t, ...n }, r) => /*#__PURE__*/ R.createElement("div", {
 	className: (0, V.default)("pgn__card-body", e),
 	ref: r,
@@ -14747,7 +14747,7 @@ function Ol({ count: e = 1, wrapper: t, className: n, containerClassName: r, con
 		"aria-busy": u.enableAnimation ?? El
 	}, t ? m.map((e, n) => R.createElement(t, { key: n }, e)) : m);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardHeader.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardHeader.js
 var kl = 20, Al = /*#__PURE__*/ R.forwardRef(({ actions: e, className: t, size: n, subtitle: r, title: i, skeletonHeight: a, skeletonWidth: o }, s) => {
 	let { isLoading: c } = (0, R.useContext)(Cl), l = (0, R.useCallback)((e) => {
 		if (/*#__PURE__*/ R.isValidElement(e)) {
@@ -14785,7 +14785,7 @@ Al.propTypes = {
 	skeletonHeight: kl,
 	skeletonWidth: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardDivider.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardDivider.js
 var jl = /*#__PURE__*/ (0, R.forwardRef)(({ className: e, ...t }, n) => /*#__PURE__*/ R.createElement("div", {
 	className: (0, V.default)("pgn__card-divider", e),
 	ref: n,
@@ -14818,7 +14818,7 @@ Nl.propTypes = {
 	skeletonHeight: Ml,
 	skeletonWidth: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardFooter.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardFooter.js
 var Pl = 18, Fl = /*#__PURE__*/ R.forwardRef(({ children: e, className: t, isStacked: n, textElement: r, skeletonHeight: i, skeletonWidth: a, orientation: o }, s) => {
 	let { orientation: c, isLoading: l } = (0, R.useContext)(Cl), u = o || c, d = `pgn__card-footer ${u}${n ? "-stacked" : ""}`, f = `pgn__card-footer-text ${u}${n ? "-stacked" : ""}`;
 	return l ? /*#__PURE__*/ R.createElement("div", { className: (0, V.default)(t, d) }, /*#__PURE__*/ R.createElement(Ol, {
@@ -14847,7 +14847,7 @@ Fl.propTypes = {
 	skeletonHeight: Pl,
 	skeletonWidth: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardFallbackDefaultImage.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardFallbackDefaultImage.js
 var Il = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXwAAACMCAYAAAB/AhJnAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAH6SURBVHgB7dRBEYBADACxwuDf5j0QUXywiYhc7zk7APzd3gNAgvABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIp4BaNpp2Q/3/wfPkGyXOQAAAABJRU5ErkJggg==", Ll = 140, Rl = 41, zl = /*#__PURE__*/ R.forwardRef(({ src: e, fallbackSrc: t, srcAlt: n, logoSrc: r, fallbackLogoSrc: i, logoAlt: a, skeletonHeight: o, skeletonWidth: s, logoSkeleton: c, logoSkeletonHeight: l, logoSkeletonWidth: u, className: d, imageLoadingType: f, skeletonDuringImageLoad: p }, m) => {
 	let { orientation: h, isLoading: g } = (0, R.useContext)(Cl), [_, v] = (0, R.useState)(!1), [y, b] = (0, R.useState)(!1), x = `pgn__card-wrapper-image-cap ${h}`, S = () => /*#__PURE__*/ R.createElement(Ol, {
 		containerClassName: "pgn__card-image-cap-loader",
@@ -14916,7 +14916,7 @@ zl.propTypes = {
 	imageLoadingType: "eager",
 	skeletonDuringImageLoad: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardStatus.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardStatus.js
 var Bl = /*#__PURE__*/ R.forwardRef(({ className: e, children: t, variant: n, icon: r, title: i, actions: a, ...o }, s) => {
 	let { isLoading: c } = (0, R.useContext)(Cl);
 	return c ? /*#__PURE__*/ R.createElement("div", {
@@ -14951,7 +14951,7 @@ Bl.propTypes = {
 	title: void 0,
 	actions: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/index.js
 var Vl = [
 	"light",
 	"dark",

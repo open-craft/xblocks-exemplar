@@ -1,5 +1,5 @@
 import { n as e, t } from "./rolldown-runtime-CYdcPHCu.js";
-import { $ as n, A as r, B as i, C as a, D as o, E as s, F as c, G as l, H as u, I as d, J as f, K as p, L as m, M as h, N as g, O as _, P as v, Q as y, R as b, S as x, T as S, U as C, V as w, W as ee, X as T, Y as E, Z as D, _ as te, at as O, b as ne, c as k, ct as A, d as re, et as ie, f as j, g as ae, h as oe, it as se, j as ce, k as le, l as M, lt as N, m as ue, n as de, nt as fe, o as pe, ot as me, p as he, q as P, r as ge, rt as F, s as _e, st as ve, t as ye, tt as be, u as xe, v as Se, w as Ce, x as we, y as Te, z as Ee } from "./palettes-pTVHV6aQ.js";
+import { $ as n, A as r, B as i, C as a, D as o, E as s, F as c, G as l, H as u, I as d, J as f, K as p, L as m, M as h, N as g, O as _, P as v, Q as y, R as b, S as x, T as S, U as C, V as w, W as ee, X as T, Y as E, Z as D, _ as te, at as O, b as ne, c as k, ct as A, d as re, et as ie, f as j, g as ae, h as oe, it as se, j as ce, k as le, l as M, lt as N, m as ue, n as de, nt as fe, o as pe, ot as me, p as he, q as P, r as ge, rt as F, s as _e, st as ve, t as ye, tt as be, u as xe, v as Se, w as Ce, x as we, y as Te, z as Ee } from "./palettes-BQpxmhLu.js";
 // node_modules/.pnpm/react-intl@6.8.9_react@18.3.1_typescript@5.9.3/node_modules/react-intl/lib/src/components/useIntl.js
 var De = /* @__PURE__ */ e(se()), I = /* @__PURE__ */ e(N());
 function Oe() {
@@ -52,7 +52,7 @@ function Ie(e) {
 	return e;
 }
 Me("formatDate"), Me("formatTime"), Me("formatNumber"), Me("formatList"), Me("formatDisplayName"), je("formatDate"), je("formatTime");
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/ActionRow/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/ActionRow/index.js
 var Le = /* @__PURE__ */ e(y());
 function Re({ as: e = "div", isStacked: t = !1, children: n, ...r }) {
 	return /*#__PURE__*/ I.createElement(e, {
@@ -1357,7 +1357,7 @@ function Sr({ as: e = "a", bsPrefix: t = "alert-link", ...n }) {
 	});
 }
 yr.Heading = xr, yr.Link = Sr;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/icons/es5/Add.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/icons/es5/Add.js
 var Cr = (e) => /*#__PURE__*/ I.createElement("svg", {
 	width: 24,
 	height: 24,
@@ -3659,7 +3659,7 @@ function Fi({ children: e, controlId: t, isInvalid: n, isValid: r, size: i }) {
 	};
 	return /*#__PURE__*/ I.createElement(Mi.Provider, { value: f }, e);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/constants.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/constants.js
 var Ii = {
 	SMALL: "sm",
 	LARGE: "lg"
@@ -3724,7 +3724,7 @@ Vi.propTypes = {
 	className: void 0,
 	muted: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlFeedback.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlFeedback.js
 function Hi({ children: e, ...t }) {
 	let { getDescriptorProps: n, isInvalid: r, isValid: i } = Ni(), a = n(t), o = (0, Le.default)("pgn__form-control-description", t.className), s = t.type || zi({
 		isInvalid: r,
@@ -3758,7 +3758,7 @@ Hi.propTypes = {
 	className: void 0,
 	muted: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlFloatingLabel.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlFloatingLabel.js
 function Ui({ children: e }) {
 	let { controlId: t } = Ni();
 	return /*#__PURE__*/ I.createElement("div", { className: "pgn__form-control-floating-label" }, /*#__PURE__*/ I.createElement("div", { className: "pgn__form-control-floating-label-content" }, /*#__PURE__*/ I.createElement("label", {
@@ -3767,7 +3767,7 @@ function Ui({ children: e }) {
 	}, e)));
 }
 Ui.propTypes = { children: L.default.node.isRequired };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlDecorator.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlDecorator.js
 function Wi({ children: e, location: t }) {
 	return /*#__PURE__*/ I.createElement("div", { className: `pgn__form-control-decorator pgn__form-control-decorator-${t}` }, e);
 }
@@ -3775,7 +3775,7 @@ Wi.propTypes = {
 	children: L.default.node.isRequired,
 	location: L.default.oneOf(["leading", "trailing"])
 }, Wi.defaultProps = { location: "leading" };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlDecoratorGroup.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlDecoratorGroup.js
 function Gi({ children: e, leadingElement: t, trailingElement: n, floatingLabel: r, className: i, ...a }) {
 	let o = Ni(a), s = a.size || o.size;
 	return /*#__PURE__*/ I.createElement("div", {
@@ -3805,7 +3805,7 @@ Gi.propTypes = {
 	className: void 0,
 	size: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControl.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControl.js
 var Ki = /*#__PURE__*/ I.forwardRef(({ as: e, className: t, controlClassName: n, leadingElement: r, trailingElement: i, floatingLabel: a, autoResize: o, onChange: s, inputMask: c, ...l }, u) => {
 	let { isInvalid: d, isValid: f, getControlProps: p, ...m } = Ni(), h = I.useRef(), g = u || h, _ = l.size || m.size, [v, y] = ki({
 		defaultValue: l.defaultValue,
@@ -3879,7 +3879,7 @@ Ki.Feedback = Hi, Ki.Description = Hi, Ki.propTypes = {
 	autoResize: !1,
 	inputMask: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormLabel.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormLabel.js
 function qi({ children: e, isInline: t = !1, ...n }) {
 	let { size: r, isControlGroup: i, getLabelProps: a } = Ni(), o = (0, Le.default)("pgn__form-label", {
 		"pgn__form-label-inline": t,
@@ -3891,7 +3891,7 @@ function qi({ children: e, isInline: t = !1, ...n }) {
 	}), c = i ? "p" : "label";
 	return /*#__PURE__*/ I.createElement(c, s, e);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormGroup.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormGroup.js
 function Ji({ children: e, controlId: t, isInvalid: n = !1, isValid: r = !1, size: i, as: a, ...o }) {
 	return /*#__PURE__*/ I.createElement(a ?? "div", {
 		...o,
@@ -3946,7 +3946,7 @@ Zi.propTypes = {
 	value: void 0,
 	defaultValue: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormRadio.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormRadio.js
 var Qi = /*#__PURE__*/ I.forwardRef((e, t) => {
 	let { getControlProps: n } = Ni(), { getRadioControlProps: r, hasRadioSetProvider: i } = Xi(), a = n({
 		...e,
@@ -3992,7 +3992,7 @@ $i.propTypes = {
 	isValid: !1,
 	disabled: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormControlSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormControlSet.js
 function ea({ as: e, className: t, isInline: n, children: r, ...i }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		className: (0, Le.default)(t, {
@@ -4013,7 +4013,7 @@ ea.propTypes = {
 	isInline: !1,
 	children: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormRadioSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormRadioSet.js
 function ta({ children: e, name: t, value: n, defaultValue: r, isInline: i, onChange: a, onFocus: o, onBlur: s, ...c }) {
 	let { getControlProps: l, useSetIsControlGroupEffect: u } = Ni();
 	u(!0);
@@ -4075,7 +4075,7 @@ function ca(e, t, n) {
 	}
 	return oa(r);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/utils/propTypes/utils.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/utils/propTypes/utils.js
 var la = (e, t, n) => ((r, i, a, ...o) => t(r) && r[i] === void 0 ? /* @__PURE__ */ Error(`${a}: ${i} is required when ${n}`) : e(r, i, a, ...o)), ua = (e, t) => t.every((t) => e[t] !== void 0), da = (e, t) => la(e, (e) => Array.isArray(t) ? ua(e, t) : e[t] === !0, `${t} ${Array.isArray(t) ? "are defined" : "is truthy"}`), fa = /*#__PURE__*/ I.forwardRef(({ className: e, screenReaderText: t, ...n }, r) => {
 	let i = {
 		...n,
@@ -4087,7 +4087,7 @@ var la = (e, t, n) => ((r, i, a, ...o) => t(r) && r[i] === void 0 ? /* @__PURE__
 		ref: r
 	}, t && /*#__PURE__*/ I.createElement("span", { className: "sr-only" }, t));
 });
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/hooks/useArrowKeyNavigationHook.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/hooks/useArrowKeyNavigationHook.js
 function pa({ event: e, currentIndex: t, activeElement: n }) {
 	t !== -1 && (n.click(), e.preventDefault());
 }
@@ -4137,7 +4137,7 @@ function ga(e = {}) {
 		return document.addEventListener("keydown", e), () => document.removeEventListener("keydown", e);
 	}, [n, t]), r;
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/messages.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/messages.js
 var _a = Ie({
 	iconButtonOpened: {
 		id: "pgn.FormAutosuggest.iconButtonOpened",
@@ -4322,7 +4322,7 @@ va.defaultProps = {
 	children: L.default.node,
 	screenReaderText: L.default.string
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Menu/MenuItem.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Menu/MenuItem.js
 function ya({ as: e = "button", children: t, defaultSelected: n = !1, iconAfter: r, iconBefore: i, ...a }) {
 	let o = (0, Le.default)(a.className, "pgn__menu-item");
 	return /*#__PURE__*/ (0, I.createElement)(e, {
@@ -4336,7 +4336,7 @@ function ya({ as: e = "button", children: t, defaultSelected: n = !1, iconAfter:
 		src: r
 	})));
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormAutosuggestOption.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormAutosuggestOption.js
 function ba({ children: e, className: t, onClick: n, ...r }) {
 	return /*#__PURE__*/ I.createElement(ya, {
 		as: "li",
@@ -4401,7 +4401,7 @@ Ca.propTypes = {
 	value: void 0,
 	defaultValue: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormCheckbox.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormCheckbox.js
 var wa = /*#__PURE__*/ I.forwardRef(({ isIndeterminate: e, ...t }, n) => {
 	let { getCheckboxControlProps: r, hasCheckboxSetProvider: i } = Sa(), a = I.useRef(), o = n || a, { getControlProps: s } = Ni(), c = s({
 		...t,
@@ -4471,7 +4471,7 @@ Ta.propTypes = {
 	floatLabelLeft: !1,
 	disabled: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormSwitch.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormSwitch.js
 var Ea = /*#__PURE__*/ I.forwardRef(({ isIndeterminate: e, ...t }, n) => {
 	let r = I.useRef(), i = n || r, { getControlProps: a } = Ni(), o = a({
 		...t,
@@ -4514,7 +4514,7 @@ Da.propTypes = {
 	helperText: void 0,
 	floatLabelLeft: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormCheckboxSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormCheckboxSet.js
 function Oa({ children: e, name: t, value: n, defaultValue: r, isInline: i, onChange: a, onFocus: o, onBlur: s, ...c }) {
 	let { getControlProps: l, useSetIsControlGroupEffect: u } = Ni();
 	u(!0);
@@ -4551,10 +4551,10 @@ Oa.propTypes = {
 	onFocus: void 0,
 	onBlur: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Form/FormSwitchSet.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Form/FormSwitchSet.js
 var ka = Oa, Aa = yn;
 Aa.Control = Ki, Aa.Radio = $i, Aa.RadioSet = ta, Aa.Autosuggest = va, Aa.AutosuggestOption = ba, Aa.Checkbox = Ta, Aa.CheckboxSet = Oa, Aa.Switch = Da, Aa.SwitchSet = ka, Aa.Label = qi, Aa.Group = Ji, Aa.Text = Vi;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalCloseButton.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalCloseButton.js
 var ja = /*#__PURE__*/ I.forwardRef(({ as: e, children: t, ...n }, r) => {
 	let { onClose: i } = (0, I.useContext)(M), a = e, o = {
 		...n,
@@ -4577,13 +4577,13 @@ ja.propTypes = {
 	className: void 0,
 	children: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeader.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeader.js
 var Ma = /*#__PURE__*/ I.forwardRef(({ as: e = "div", children: t, ...n }, r) => /*#__PURE__*/ I.createElement(e, {
 	...n,
 	ref: r,
 	className: (0, Le.default)("pgn__modal-header", n.className)
 }, t));
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogTitle.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogTitle.js
 function Na({ as: e, children: t, ...n }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		...n,
@@ -4598,7 +4598,7 @@ Na.propTypes = {
 	as: "h2",
 	className: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogFooter.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogFooter.js
 function Pa({ as: e, children: t, ...n }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		...n,
@@ -4613,7 +4613,7 @@ Pa.propTypes = {
 	as: "div",
 	className: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/hooks/useIsVisibleHook.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/hooks/useIsVisibleHook.js
 var Fa = (e = !0) => {
 	let t = (0, I.useRef)(null), [n, r] = (0, I.useState)(e);
 	return (0, I.useEffect)(() => {
@@ -4634,7 +4634,7 @@ var Fa = (e = !0) => {
 		return () => {};
 	}, []), [n, t];
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogBody.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogBody.js
 function Ia({ as: e, children: t, ...n }) {
 	let [r, i] = Fa(), [a, o] = Fa(), s = (0, Le.default)("pgn__modal-body", n.className, {
 		"pgn__modal-body-scroll-top": r,
@@ -4653,7 +4653,7 @@ Ia.propTypes = {
 	as: "div",
 	className: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeroContent.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeroContent.js
 function La({ as: e, children: t, ...n }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		...n,
@@ -4668,7 +4668,7 @@ La.propTypes = {
 	as: "div",
 	className: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeroBackground.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogHeroBackground.js
 function Ra({ as: e, backgroundSrc: t, children: n, ...r }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		...r,
@@ -4692,7 +4692,7 @@ Ra.propTypes = {
 	className: void 0,
 	style: {}
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialogHero.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialogHero.js
 function za({ as: e, children: t, ...n }) {
 	return /*#__PURE__*/ I.createElement(e, {
 		...n,
@@ -4707,13 +4707,13 @@ za.propTypes = {
 	as: "div",
 	className: void 0
 }, za.Content = La, za.Background = Ra;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/messages.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/messages.js
 var Ba = Ie({ closeButtonText: {
 	id: "pgn.Modal.closeButon",
 	defaultMessage: "Close",
 	description: "Accessible name for the close button in the modal dialog"
 } });
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalDialog.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalDialog.js
 function Va({ children: e, title: t, isOpen: n = !1, onClose: r, size: i = "md", variant: a = "default", hasCloseButton: o = !0, closeLabel: s, isFullscreenScroll: c = !1, className: l, isFullscreenOnMobile: u = !1, isBlocking: d = !1, zIndex: f, isOverflowVisible: p }) {
 	let m = Oe(), h = s || m.formatMessage(Ba.closeButtonText), g = vr({ query: "(max-width: 767.98px)" }), _ = u && g;
 	return /*#__PURE__*/ I.createElement(pe, {
@@ -4739,7 +4739,7 @@ function Va({ children: e, title: t, isOpen: n = !1, onClose: r, size: i = "md",
 	})), e));
 }
 Va.Header = Ma, Va.Title = Na, Va.Footer = Pa, Va.CloseButton = ja, Va.Body = Ia, Va.Hero = za;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/hooks/useToggleHook.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/hooks/useToggleHook.js
 function Ha(e = !1, t = {}) {
 	let { handleToggleOn: n, handleToggleOff: r, handleToggle: i } = t, [a, o] = (0, I.useState)(e), s = (0, I.useCallback)(() => {
 		o(!0), n?.(), i?.(!0);
@@ -4759,7 +4759,7 @@ function Ha(e = !1, t = {}) {
 		])
 	];
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/withDeprecatedProps.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/withDeprecatedProps.js
 var Ua = /*#__PURE__*/ function(e) {
 	return e.MOVED = "MOVED", e.REMOVED = "REMOVED", e.FORMAT = "FORMAT", e.MOVED_AND_FORMAT = "MOVED_AND_FORMAT", e;
 }({});
@@ -4799,7 +4799,7 @@ function Wa(e, t, n) {
 	}
 	return r;
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Menu/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Menu/index.js
 function Ga({ as: e = "div", arrowKeyNavigationSelector: t = "a:not(:disabled),button:not(:disabled),input:not(:disabled)", children: n, ...r }) {
 	let i = ga({ selectors: t }), a = (0, Le.default)(r.className, "pgn__menu");
 	return /*#__PURE__*/ (0, I.createElement)(e, {
@@ -4989,7 +4989,7 @@ var Xa = /*#__PURE__*/ o({ defaultModifiers: [
 		forceUpdate: u.current ? u.current.forceUpdate : null
 	};
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/PopperElement.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/PopperElement.js
 function no({ children: e, target: t, strategy: n, placement: r, modifiers: i }) {
 	let [a, o] = (0, I.useState)(null), { styles: s, attributes: c } = to(t, a, {
 		modifiers: i,
@@ -5039,7 +5039,7 @@ no.defaultProps = { target: void 0 }, no.propTypes = {
 		options: { tether: !1 }
 	}]
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Modal/ModalPopup.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Modal/ModalPopup.js
 var ro = {
 	right: [-2, 10],
 	left: [-2, 10]
@@ -5091,7 +5091,7 @@ io.propTypes = {
 	positionRef: null,
 	hasArrow: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Menu/SelectMenu.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Menu/SelectMenu.js
 var ao = "Select...";
 function oo({ defaultMessage: e, children: t, className: n, variant: r, disabled: i, ...a }) {
 	let [o, s] = (0, I.useState)(null), c = I.useRef(!1), l = I.useMemo(() => Array.from({ length: t.length }).map(() => /*#__PURE__*/ I.createRef()), [t.length]), u = (0, I.useCallback)(() => {
@@ -5206,7 +5206,7 @@ lo.propTypes = {
 	beforeBodyNode: null,
 	afterBodyNode: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Nav/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Nav/index.js
 function uo(e) {
 	return /*#__PURE__*/ I.createElement(Vn, { ...e });
 }

@@ -1,4 +1,4 @@
-import { a as e, f as t, i as n, n as r, t as i, u as a } from "./CheckCircle-BP0wmEU_.js";
+import { a as e, f as t, i as n, n as r, t as i, u as a } from "./CheckCircle-fIEWnDDF.js";
 // src/ideas-overview-block/student-ui/App.tsx
 var o = t(), s = ({ data: t }) => /* @__PURE__ */ (0, o.jsx)("div", {
 	className: "ideas-overview-xblock",
