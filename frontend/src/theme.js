@@ -7,17 +7,16 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { dirname } from "path";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
+const __dirname = dirname(fileURLToPath(import.meta.resolve('@openedx/paragon/package.json')));
 console.log(__dirname);
-console.log(__filename);
+console.log(path.resolve(__dirname, "tokens/src/core/**/*.json"));
 
 async function main() {
   const StyleDictionary = await initializeStyleDictionary({ themes: [] });
   const coreConfig = {
     include: [
-      path.resolve(__dirname, "../tokens/src/core/**/*.json"),
-      path.resolve(__dirname, "../tokens/src/core/**/*.toml"),
+      path.resolve(__dirname, "tokens/src/core/**/*.json"),
+      path.resolve(__dirname, "tokens/src/core/**/*.toml"),
     ],
     source: [],
     parsers: ["toml-parser"],
@@ -47,8 +46,8 @@ async function main() {
     ...coreConfig,
     include: [
       ...coreConfig.include,
-      path.resolve(__dirname, `./tokens/src/themes/light/**/*.json`),
-      path.resolve(__dirname, `./tokens/src/themes/light/**/*.toml`),
+      path.resolve(__dirname, `tokens/src/themes/light/**/*.json`),
+      path.resolve(__dirname, `tokens/src/themes/light/**/*.toml`),
     ],
     source: [
       `./tokens/${block}/${variant}.json`,
@@ -83,6 +82,7 @@ async function main() {
   await Promise.all(
     ["variant1", "variant2"].map(async (variant) => {
       const config = getStyleDictionaryConfig("cover-block", variant);
+      console.log(config);
       const sd = new StyleDictionary(config);
       await sd.cleanAllPlatforms();
       await sd.buildAllPlatforms();

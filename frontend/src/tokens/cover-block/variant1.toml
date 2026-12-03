@@ -1,4 +1,4 @@
-[color.primary.base]
+[section-cover.top-header.color]
 "$value" = "red"
 
 [color.secondary.base]
