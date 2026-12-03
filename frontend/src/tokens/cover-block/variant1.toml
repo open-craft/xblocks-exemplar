@@ -1,2 +1,5 @@
 [color.primary.base]
 "$value" = "red"
+
+[color.secondary.base]
+"$value" = "{color.primary.base}"
