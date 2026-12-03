@@ -1,2 +1,2 @@
 [section-cover.top-header.color]
-"$value" = "blue"
+"$value" = "{color.secondary.base}"

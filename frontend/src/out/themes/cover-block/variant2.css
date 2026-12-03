@@ -1111,7 +1111,6 @@
   --border-color-nav-tabs-link-border-hover-top: transparent;
   --border-color-nav-tabs-link-border-hover-right: transparent;
   --border-color-nav-tabs-link-border-hover-left: transparent;
-  --section-cover-top-header-color: blue;
   --size-alert-border-radius: var(--size-border-radius-base);
   --size-badge-focus-width: var(--size-input-btn-focus-width);
   --size-btn-border-radius-base: var(--size-border-radius-base);
@@ -2191,6 +2190,7 @@
   --content-navbar-toggler-dark-icon-bg: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='var(--color-navbar-dark-text)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
   --content-navbar-toggler-light-icon-bg: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='var(--color-navbar-light-text)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
   --border-color-nav-tabs-link-border-active: var(--color-primary-500);
+  --section-cover-top-header-color: var(--color-secondary-base);
   --size-btn-focus-border-radius-lg: var(--size-btn-focus-border-radius-base);
   --size-form-input-height-border: calc(var(--size-form-input-width-border) * 2);
   --size-form-input-height-lg: calc(var(--typography-form-input-line-height-lg) * 1em + var(--spacing-input-btn-padding-lg-y) * 2 + var(--size-form-input-height-border));

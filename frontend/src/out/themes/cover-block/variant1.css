@@ -1111,7 +1111,6 @@
   --border-color-nav-tabs-link-border-hover-top: transparent;
   --border-color-nav-tabs-link-border-hover-right: transparent;
   --border-color-nav-tabs-link-border-hover-left: transparent;
-  --section-cover-top-header-color: red;
   --size-alert-border-radius: var(--size-border-radius-base);
   --size-badge-focus-width: var(--size-input-btn-focus-width);
   --size-btn-border-radius-base: var(--size-border-radius-base);
@@ -1560,7 +1559,7 @@
   --color-primary-700: var(--color-primary-base); /** Primary color of level 700. */
   --color-primary-800: var(--color-primary-base); /** Primary color of level 800. */
   --color-primary-900: var(--color-primary-base); /** Primary color of level 900. */
-  --color-secondary-base: var(--color-primary-base); /** Basic secondary color. */
+  --color-secondary-base: var(--color-gray-700); /** Basic secondary color. */
   --color-brand-100: var(--color-brand-base); /** Brand color of level 100. */
   --color-brand-200: var(--color-brand-base); /** Brand color of level 200. */
   --color-brand-300: var(--color-brand-base); /** Brand color of level 300. */
@@ -1607,6 +1606,7 @@
   --color-action-default-dark-base: var(--color-dark-base);
   --color-action-default-accent-a: var(--color-accent-a);
   --color-action-default-accent-b: var(--color-accent-b);
+  --section-cover-top-header-color: var(--color-primary-base);
   --size-btn-border-width: var(--size-input-btn-border-width);
   --size-btn-focus-border-radius-base: calc(var(--size-btn-border-radius-base) + var(--spacing-btn-focus-border-gap));
   --size-btn-focus-border-radius-sm: var(--size-btn-border-radius-base);

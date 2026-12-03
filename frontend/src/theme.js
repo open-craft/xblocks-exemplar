@@ -82,7 +82,6 @@ async function main() {
   await Promise.all(
     ["variant1", "variant2"].map(async (variant) => {
       const config = getStyleDictionaryConfig("cover-block", variant);
-      console.log(config);
       const sd = new StyleDictionary(config);
       await sd.cleanAllPlatforms();
       await sd.buildAllPlatforms();
