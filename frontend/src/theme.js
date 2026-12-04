@@ -10,7 +10,7 @@ import { dirname } from "path";
 const __dirname = dirname(fileURLToPath(import.meta.resolve('@openedx/paragon/package.json')));
 
 async function main() {
-  const StyleDictionary = await initializeStyleDictionary({ themes: [] });
+  const StyleDictionary = await initializeStyleDictionary({ themes: ['light'] });
   const coreConfig = {
     include: [
       path.resolve(__dirname, "tokens/src/core/**/*.json"),
@@ -29,7 +29,7 @@ async function main() {
       css: {
         prefix: "",
         transformGroup: "paragon-css",
-        buildPath: `out/`,
+        buildPath: `./`,
         options: {
           fileHeader: "customFileHeader",
         },
@@ -60,10 +60,14 @@ async function main() {
     platforms: {
       css: {
         ...coreConfig.platforms.css,
+        prefix:'',
+        transformGroup: 'paragon-css-app',
         files: [
           {
             format: "css/variables",
-            destination: `themes/${block}/${variant}.css`,
+            destination: `${block}/student-ui/styles/variants/${variant}.css`,
+            // There is already a transform that will add the pgn prefix for
+            // non-source tokens
             filter: (token) => token.isSource,
             options: {
               selector: `.variant-${variant}`,
