@@ -8,8 +8,6 @@ import { fileURLToPath } from "url";
 import { dirname } from "path";
 
 const __dirname = dirname(fileURLToPath(import.meta.resolve('@openedx/paragon/package.json')));
-console.log(__dirname);
-console.log(path.resolve(__dirname, "tokens/src/core/**/*.json"));
 
 async function main() {
   const StyleDictionary = await initializeStyleDictionary({ themes: [] });
@@ -66,9 +64,7 @@ async function main() {
           {
             format: "css/variables",
             destination: `themes/${block}/${variant}.css`,
-            // filter: transformSourceTokensOnly
-            //   ? `isSource.${variant}`
-            //   : `isThemeVariant.${variant}`,
+            filter: (token) => token.isSource,
             options: {
               selector: `.variant-${variant}`,
               outputReferences: true,
