@@ -3,6 +3,8 @@ import {
   getTokensStudioTransforms,
   colorTransform,
 } from "@openedx/paragon/tokens/style-dictionary.js";
+import { replace } from 'formik';
+import * as fs from 'node:fs';
 import path from "path";
 import { fileURLToPath } from "url";
 import { dirname } from "path";
@@ -40,7 +42,17 @@ async function main() {
     },
   };
 
-  const getStyleDictionaryConfig = (block, variant) => ({
+
+  const blockVariants = (await Array.fromAsync(fs.promises.glob('./**/tokens/variants/*.toml'))).map(
+    path => {
+      const [block, variant] = path.split('/tokens/variants/');
+      return { block, variant: variant.replace('.toml', '') };
+    }
+  );
+  console.log(blockVariants)
+  // return
+
+  const getVariantStyleDictionaryConfig = (block, variant) => ({
     ...coreConfig,
     include: [
       ...coreConfig.include,
@@ -48,8 +60,8 @@ async function main() {
       path.resolve(__dirname, `tokens/src/themes/light/**/*.toml`),
     ],
     source: [
-      `./tokens/${block}/${variant}.json`,
-      `./tokens/${block}/${variant}.toml`,
+      `./${block}/tokens/variants/${variant}.json`,
+      `./${block}/tokens/variants/${variant}.toml`,
     ],
     transform: {
       "color/sass-color-functions": {
@@ -80,8 +92,8 @@ async function main() {
   });
 
   await Promise.all(
-    ["variant1", "variant2"].map(async (variant) => {
-      const config = getStyleDictionaryConfig("cover-block", variant);
+    blockVariants.map(async ({ block, variant }) => {
+      const config = getVariantStyleDictionaryConfig(block, variant);
       const sd = new StyleDictionary(config);
       await sd.cleanAllPlatforms();
       await sd.buildAllPlatforms();
