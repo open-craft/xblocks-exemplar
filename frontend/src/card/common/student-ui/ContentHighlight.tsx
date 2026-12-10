@@ -20,9 +20,24 @@ export function ContentHighlight({
 
   return (
     <div className={`content-highlight ${orientationClass}`}>
-      <h4 className="content-highlight-subtitle text-accent">{subtitle}</h4>
-      <h3 className="content-highlight-title">{title}</h3>
-      <p className="content-highlight-description">{description}</p>
+      <h4
+        className="content-highlight-subtitle text-accent"
+        data-empty={subtitle.trim() ? undefined : true}
+      >
+        {subtitle}
+      </h4>
+      <h3
+        className="content-highlight-title"
+        data-empty={title.trim() ? undefined : true}
+      >
+        {title}
+      </h3>
+      <p
+        className="content-highlight-description"
+        data-empty={description.trim() ? undefined : true}
+      >
+        {description}
+      </p>
     </div>
   );
 }
