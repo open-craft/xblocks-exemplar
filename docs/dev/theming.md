@@ -103,6 +103,7 @@ providing the source paths for the tokens, and configuring where to place the
 output files.
 
 ### What does the `pgn-annotate-token-extensions-with-references` preprocessor do?
+
 This preprocessor goes through all the tokens and annotates tokens that are
 indirectly used, so they can also be included in our CSS output.
 
@@ -130,6 +131,6 @@ of values till we reach the base value. So you should see the following output:
 --pgn-size-card-image-border-radius: var(--pgn-size-card-border-radius-base);
 --cover-image-border-radius: var(--pgn-size-card-image-border-radius);
 ```
+
 The chain is now complete, and with our without the base theme, we get a proper
 value for `--cover-image-border-radius`.
-

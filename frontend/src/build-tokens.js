@@ -12,7 +12,6 @@ const paragonPackageDir = dirname(
   fileURLToPath(import.meta.resolve('@openedx/paragon/package.json')),
 );
 
-
 const StyleDictionary = await initializeStyleDictionary({
   themes: ['light'],
 });
@@ -58,43 +57,49 @@ const baseConfig = {
   },
 };
 
-
 async function buildDocsJson() {
   const config = {
     ...baseConfig,
     hooks: {
       formats: {
-        jsonDocs: ({dictionary}) => {
-          return JSON.stringify(dictionary.allTokens.map((token) => ({
-            name: token.name,
-            value: token.$value,
-            type: token.$type,
-            originalValue: token?.original?.$value??null,
-            description: token.$description,
-            block: token.filePath.split('/tokens/')[0],
-            variant: token.filePath.split('/tokens/palettes/')?.[1]?.replace('.toml', '')??null,
-          })), null, 2);
-        }
-      }
+        jsonDocs: ({ dictionary }) => {
+          return JSON.stringify(
+            dictionary.allTokens.map((token) => ({
+              name: token.name,
+              value: token.$value,
+              type: token.$type,
+              originalValue: token?.original?.$value ?? null,
+              description: token.$description,
+              block: token.filePath.split('/tokens/')[0],
+              variant:
+                token.filePath
+                  .split('/tokens/palettes/')?.[1]
+                  ?.replace('.toml', '') ?? null,
+            })),
+            null,
+            2,
+          );
+        },
+      },
     },
     source: [
       `./**/tokens/default.toml`,
       `./**/tokens/default/*.toml`,
-      `./**/tokens/palettes/*.toml`
+      `./**/tokens/palettes/*.toml`,
     ],
     platforms: {
       jsonDocs: {
         transformGroup: 'paragon-css-app',
         buildPath: '../../docs/tokens/',
-        files:[
+        files: [
           {
             destination: 'tokens.json',
             format: 'jsonDocs',
-            filter: (token) => token.isSource
-          }
-        ]
-      }
-    }
+            filter: (token) => token.isSource,
+          },
+        ],
+      },
+    },
   };
   const sd = new StyleDictionary(config);
   await sd.cleanAllPlatforms();
@@ -144,7 +149,6 @@ async function main() {
   );
   await buildDocsJson();
 }
-
 
 const getXBlockStyleDictionaryConfig = (block) => ({
   ...baseConfig,
