@@ -1,5 +1,5 @@
 import { n as e } from "./rolldown-runtime-CYdcPHCu.js";
-import { M as t, a as n, c as r, d as i, f as a, h as o, l as s, n as c, r as l, t as u, u as d, y as f } from "./Stack-CocSt0mv.js";
+import { M as t, a as n, c as r, d as i, f as a, h as o, l as s, n as c, r as l, t as u, u as d, y as f } from "./Stack-BEgw6dcx.js";
 // node_modules/.pnpm/react-bootstrap@1.6.8_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-bootstrap/esm/Badge.js
 var p = /* @__PURE__ */ e(a()), m = /* @__PURE__ */ e(t()), h = [
 	"bsPrefix",
@@ -38,7 +38,7 @@ var v = [
 	].concat(h)) }));
 });
 x.displayName = "Row", x.defaultProps = b;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Badge/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Badge/index.js
 var S = /*#__PURE__*/ m.forwardRef(({ as: e = "span", variant: t = "primary", pill: n = !1, bsPrefix: r = "badge", ...i }, a) => /*#__PURE__*/ m.createElement(_, {
 	as: e,
 	variant: t,
@@ -85,7 +85,7 @@ function T(e, t, n) {
 	}
 	return r;
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardBody.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardBody.js
 var E = /*#__PURE__*/ m.forwardRef(({ className: e, children: t, ...n }, r) => /*#__PURE__*/ m.createElement("div", {
 	className: (0, p.default)("pgn__card-body", e),
 	ref: r,
@@ -151,7 +151,7 @@ function P({ count: e = 1, wrapper: t, className: n, containerClassName: r, cont
 		"aria-busy": u.enableAnimation ?? M
 	}, t ? h.map((e, n) => m.createElement(t, { key: n }, e)) : h);
 }
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardHeader.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardHeader.js
 var ee = 20, F = /*#__PURE__*/ m.forwardRef(({ actions: e, className: t, size: n, subtitle: r, title: i, skeletonHeight: a, skeletonWidth: o }, s) => {
 	let { isLoading: c } = (0, m.useContext)(k), l = (0, m.useCallback)((e) => {
 		if (/*#__PURE__*/ m.isValidElement(e)) {
@@ -189,7 +189,7 @@ F.propTypes = {
 	skeletonHeight: ee,
 	skeletonWidth: null
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardDivider.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardDivider.js
 var I = /*#__PURE__*/ (0, m.forwardRef)(({ className: e, ...t }, n) => /*#__PURE__*/ m.createElement("div", {
 	className: (0, p.default)("pgn__card-divider", e),
 	ref: n,
@@ -222,7 +222,7 @@ R.propTypes = {
 	skeletonHeight: L,
 	skeletonWidth: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardFooter.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardFooter.js
 var z = 18, B = /*#__PURE__*/ m.forwardRef(({ children: e, className: t, isStacked: n, textElement: r, skeletonHeight: i, skeletonWidth: a, orientation: o }, s) => {
 	let { orientation: c, isLoading: l } = (0, m.useContext)(k), u = o || c, d = `pgn__card-footer ${u}${n ? "-stacked" : ""}`, f = `pgn__card-footer-text ${u}${n ? "-stacked" : ""}`;
 	return l ? /*#__PURE__*/ m.createElement("div", { className: (0, p.default)(t, d) }, /*#__PURE__*/ m.createElement(P, {
@@ -251,7 +251,7 @@ B.propTypes = {
 	skeletonHeight: z,
 	skeletonWidth: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardFallbackDefaultImage.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardFallbackDefaultImage.js
 var V = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXwAAACMCAYAAAB/AhJnAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAH6SURBVHgB7dRBEYBADACxwuDf5j0QUXywiYhc7zk7APzd3gNAgvABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIoQPECF8gAjhA0QIHyBC+AARwgeIED5AhPABIp4BaNpp2Q/3/wfPkGyXOQAAAABJRU5ErkJggg==", H = 140, U = 41, W = /*#__PURE__*/ m.forwardRef(({ src: e, fallbackSrc: t, srcAlt: n, logoSrc: r, fallbackLogoSrc: i, logoAlt: a, skeletonHeight: o, skeletonWidth: s, logoSkeleton: c, logoSkeletonHeight: l, logoSkeletonWidth: u, className: d, imageLoadingType: f, skeletonDuringImageLoad: h }, g) => {
 	let { orientation: _, isLoading: v } = (0, m.useContext)(k), [y, b] = (0, m.useState)(!1), [x, S] = (0, m.useState)(!1), C = `pgn__card-wrapper-image-cap ${_}`, w = () => /*#__PURE__*/ m.createElement(P, {
 		containerClassName: "pgn__card-image-cap-loader",
@@ -320,7 +320,7 @@ W.propTypes = {
 	imageLoadingType: "eager",
 	skeletonDuringImageLoad: !1
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/CardStatus.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/CardStatus.js
 var G = /*#__PURE__*/ m.forwardRef(({ className: e, children: t, variant: n, icon: r, title: i, actions: a, ...o }, s) => {
 	let { isLoading: c } = (0, m.useContext)(k);
 	return c ? /*#__PURE__*/ m.createElement("div", {
@@ -355,7 +355,7 @@ G.propTypes = {
 	title: void 0,
 	actions: void 0
 };
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/Card/index.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/Card/index.js
 var K = [
 	"light",
 	"dark",

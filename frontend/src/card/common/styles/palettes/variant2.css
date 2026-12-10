@@ -1,0 +1,12 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ * See <PARAGON_ROOT>/tokens/README.md for more details.
+ */
+
+.palette-variant2 {
+  --pgn-color-gray-700: #454545FF; /** Gray color of level 700. */
+  --pgn-color-secondary-base: var(--pgn-color-gray-700); /** Basic secondary color. */
+  --pgn-color-action-default-gray-700: var(--pgn-color-gray-700);
+  --pgn-color-action-default-secondary-base: var(--pgn-color-secondary-base);
+  --section-cover-top-header-color: var(--pgn-color-secondary-base);
+}

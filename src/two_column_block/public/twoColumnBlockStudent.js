@@ -1,4 +1,4 @@
-import { E as e, _ as t, a as n, c as r, d as i, g as a, i as o, l as s, n as c, o as l, p as u, s as d, t as f, u as p, v as m, w as h } from "./Button-S0oiaC6q.js";
+import { E as e, _ as t, a as n, c as r, d as i, g as a, i as o, l as s, n as c, o as l, p as u, s as d, t as f, u as p, v as m, w as h } from "./Button-Y44K6986.js";
 // node_modules/.pnpm/react-bootstrap@1.6.8_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-bootstrap/esm/Image.js
 var g = /* @__PURE__ */ e(i()), _ = /* @__PURE__ */ e(h()), v = /* @__PURE__ */ e(l()), y = [
 	"bsPrefix",
@@ -21,7 +21,7 @@ var b = {
 	return /*#__PURE__*/ _.createElement("img", s({ ref: t }, u, { className: (0, g.default)(i, f) }));
 });
 x.displayName = "Image", x.defaultProps = b;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/icons/es5/Launch.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/icons/es5/Launch.js
 var S = (e) => /*#__PURE__*/ _.createElement("svg", {
 	width: 24,
 	height: 24,

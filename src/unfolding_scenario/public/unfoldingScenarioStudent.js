@@ -1,5 +1,5 @@
 import { n as e } from "./rolldown-runtime-CYdcPHCu.js";
-import { G as t, K as n, Q as r, X as i, Z as a, _ as o, a as s, c, d as l, et as u, f as d, g as f, h as p, i as m, lt as h, m as ee, n as g, nt as _, p as v, tt as y, v as b, z as x } from "./palettes-pTVHV6aQ.js";
+import { G as t, K as n, Q as r, X as i, Z as a, _ as o, a as s, c, d as l, et as u, f as d, g as f, h as p, i as m, lt as h, m as ee, n as g, nt as _, p as v, tt as y, v as b, z as x } from "./palettes-BQpxmhLu.js";
 // node_modules/.pnpm/react-bootstrap@1.6.8_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-bootstrap/esm/Container.js
 var S = /* @__PURE__ */ e(r()), C = /* @__PURE__ */ e(h()), w = [
 	"bsPrefix",
@@ -59,7 +59,7 @@ var re = [
 	].concat(p)) }));
 });
 A.displayName = "Row", A.defaultProps = k;
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/icons/es5/ArrowForward.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/icons/es5/ArrowForward.js
 var j = (e) => /*#__PURE__*/ C.createElement("svg", {
 	width: 24,
 	height: 24,
@@ -110,7 +110,7 @@ var j = (e) => /*#__PURE__*/ C.createElement("svg", {
 	ref: o,
 	className: (0, S.default)(a.className, e && F[e])
 }, t));
-// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_jquery@4.0.0_popper.j_4d3d78a27b7b6469417ee8e6fd4ead53/node_modules/@openedx/paragon/dist/hooks/useWindowSizeHook.js
+// node_modules/.pnpm/@openedx+paragon@23.23.2_@types+node@24.19.2_@types+react@18.3.31_debug@4.4.3_supports-_fb96df02d71713aa28e227edf502328a/node_modules/@openedx/paragon/dist/hooks/useWindowSizeHook.js
 function L() {
 	let [e, t] = (0, C.useState)({
 		width: void 0,

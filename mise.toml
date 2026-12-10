@@ -107,6 +107,18 @@ depends = ["quality:frontend", "test:frontend:unit"]
 description = "Run all tests"
 depends = "test:*"
 
+[tasks."docs:build"]
+description = "Compile Documentation"
+sources = ["mkdocs.yml", "docs/**"]
+run = "uv run mkdocs build"
+depends = ["build:tokens"]
+
+[tasks."docs:preview"]
+description = "Preview Documentations"
+run = "uv run mkdocs serve --livereload"
+depends = ["build:tokens"]
+
+
 [tasks.compile]
 description = "Compile frontend TypeScript"
 run = "pnpm run build:typescript"
@@ -121,6 +133,19 @@ arg "<xblock>" help="XBlock to build"
 run = "XBLOCK=${usage_xblock} pnpm run build:vite"
 dir = "./frontend"
 depends = ["compile"]
+
+[tasks."build:tokens"]
+description = "Build Block Tokens"
+sources = [
+  "src/**/tokens/**/*.toml",
+  "src/build-tokens.js",
+]
+run = "pnpm run build:tokens"
+dir = "./frontend"
+
+[tasks."build:tokens:watch"]
+description = "Build Block Tokens in watch mode"
+run = "mise watch build:tokens"
 
 [tasks."build:watch"]
 description = "Build a specific block in watch mode"
