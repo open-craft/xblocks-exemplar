@@ -3,7 +3,7 @@
  * See <PARAGON_ROOT>/tokens/README.md for more details.
  */
 
-.variant-variant1 {
+.palette-variant1 {
   --pgn-color-primary-base: #0A3055FF; /** Basic primary color. */
   --pgn-color-action-default-primary-base: var(--pgn-color-primary-base);
   --section-cover-top-header-color: var(--pgn-color-primary-base);

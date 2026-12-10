@@ -3,7 +3,7 @@
  * See <PARAGON_ROOT>/tokens/README.md for more details.
  */
 
-.variant-variant2 {
+.palette-variant2 {
   --pgn-color-gray-700: #454545FF; /** Gray color of level 700. */
   --pgn-color-secondary-base: var(--pgn-color-gray-700); /** Basic secondary color. */
   --pgn-color-action-default-gray-700: var(--pgn-color-gray-700);
