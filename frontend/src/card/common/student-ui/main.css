@@ -11,13 +11,11 @@
 }
 
 /* Empty optional fields must not offset the visible content from the center. */
-.card-grid-xblock--horizontal .content-highlight > [data-empty] {
+.card-grid-xblock--horizontal .content-highlight > :empty {
   display: none;
 }
 
-.card-grid-xblock--horizontal
-  .content-highlight
-  > :not(:has(~ :not([data-empty]))) {
+.card-grid-xblock--horizontal .content-highlight > :not(:has(~ :not(:empty))) {
   margin-bottom: 0;
 }
 
