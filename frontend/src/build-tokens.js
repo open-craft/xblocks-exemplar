@@ -1,4 +1,7 @@
-import { getTokensStudioTransforms, initializeStyleDictionary, } from '@openedx/paragon/tokens/style-dictionary.js';
+import {
+  getTokensStudioTransforms,
+  initializeStyleDictionary,
+} from '@openedx/paragon/tokens/style-dictionary.js';
 
 import * as fs from 'node:fs';
 import path, { dirname } from 'path';
@@ -106,22 +109,16 @@ async function buildDocsJson() {
 async function buildPalettes(block) {
   if (block.palettes.length > 0) {
     await Promise.all(
-      block.palettes.map(async ({
-        id,
-        label
-      }) => {
+      block.palettes.map(async ({ id, label }) => {
         const config = getPaletteStyleDictionaryConfig(block, id);
         const sd = new StyleDictionary(config);
         await sd.cleanAllPlatforms();
         await sd.buildAllPlatforms();
       }),
     );
-    const indexContents = block.palettes.map(({
-      id,
-      name
-    }) => (
-      `@import "${id}.css"; /* ${name} Palette */`
-    )).join('\n');
+    const indexContents = block.palettes
+      .map(({ id, name }) => `@import "${id}.css"; /* ${name} Palette */`)
+      .join('\n');
     await fs.promises.writeFile(
       `${block.path}/styles/palettes/index.css`,
       indexContents,
@@ -184,37 +181,39 @@ const getPaletteStyleDictionaryConfig = (block, palette) => ({
 });
 
 async function main() {
-  const xBlocksFiles = (
-    await Array.fromAsync(fs.promises.glob('./**/xblock.json'))
+  const xBlocksFiles = await Array.fromAsync(
+    fs.promises.glob('./**/xblock.json'),
   );
-  const xblocks = await Promise.all(xBlocksFiles.map(async (configPath) => {
-    const pathDir = path.dirname(configPath);
-    const blockData = (await import(pathToFileURL(path.resolve(configPath)), { with: { type: 'json' } })).default;
-    const palettesConfigPath = path.resolve(pathDir, 'palettes.ts');
-    let palettes = [];
-    let paletteSelector = (pId) => `.palette-${pId}`;
-    if (fs.existsSync(palettesConfigPath)) {
-      try {
-        const paletteConfig = (await import(pathToFileURL(palettesConfigPath)));
-        palettes = paletteConfig.COLOR_PALETTES;
-        paletteSelector = paletteConfig?.paletteSelector ?? paletteSelector;
-      } catch (e) {
-        console.error(`Error importing palettes for ${pathDir}: ${e}`);
+  const xblocks = await Promise.all(
+    xBlocksFiles.map(async (configPath) => {
+      const pathDir = path.dirname(configPath);
+      const blockData = (
+        await import(pathToFileURL(path.resolve(configPath)), {
+          with: { type: 'json' },
+        })
+      ).default;
+      const palettesConfigPath = path.resolve(pathDir, 'palettes.ts');
+      let palettes = [];
+      let paletteSelector = (pId) => `.palette-${pId}`;
+      if (fs.existsSync(palettesConfigPath)) {
+        try {
+          const paletteConfig = await import(pathToFileURL(palettesConfigPath));
+          palettes = paletteConfig.COLOR_PALETTES;
+          paletteSelector = paletteConfig?.paletteSelector ?? paletteSelector;
+        } catch (e) {
+          console.error(`Error importing palettes for ${pathDir}: ${e}`);
+        }
       }
-    }
-    return ({
-      path: pathDir,
-      palettes,
-      paletteSelector,
-      ...blockData,
-    });
-  }));
-
-  await Promise.all(
-    xblocks.map(async (block) => await buildBlock(
-      block,
-    )),
+      return {
+        path: pathDir,
+        palettes,
+        paletteSelector,
+        ...blockData,
+      };
+    }),
   );
+
+  await Promise.all(xblocks.map(async (block) => await buildBlock(block)));
   await buildDocsJson();
 }
 

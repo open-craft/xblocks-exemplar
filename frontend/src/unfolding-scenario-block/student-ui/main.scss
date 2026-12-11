@@ -37,9 +37,7 @@
       border-bottom-left-radius: 0;
 
       h5 {
-        color: var(
-          --unfolding-scenario-color-text-interactive
-        ) !important;
+        color: var(--unfolding-scenario-color-text-interactive) !important;
       }
 
       .border-right {
@@ -110,8 +108,7 @@
     }
 
     &:focus-visible {
-      outline: 2px solid
-        var(--unfolding-scenario-color-border-sec-action-focus);
+      outline: 2px solid var(--unfolding-scenario-color-border-sec-action-focus);
       outline-offset: 2px;
     }
 
@@ -131,8 +128,7 @@
     display: inline-block;
     background-color: var(--unfolding-scenario-color-interact-emphasis);
     color: var(--unfolding-scenario-color-icon-interact-default);
-    border: 1px solid
-      var(--unfolding-scenario-color-border-interact-default);
+    border: 1px solid var(--unfolding-scenario-color-border-interact-default);
     border-radius: var(--pgn-spacing-spacer-base);
     border-bottom-left-radius: 0;
     padding: calc(var(--pgn-spacing-spacer-base) * 0.5);
@@ -278,41 +274,27 @@
   // See OptionFeedback.tsx.
   // NOTE: this isn't finalised yet.
   .text-feedback-negative {
-    color: var(
-      --unfolding-scenario-color-txt-feedback-negative
-    ) !important;
+    color: var(--unfolding-scenario-color-txt-feedback-negative) !important;
   }
   .text-icon-interact-negative {
-    color: var(
-      --unfolding-scenario-color-icon-interact-negative
-    ) !important;
+    color: var(--unfolding-scenario-color-icon-interact-negative) !important;
   }
   .text-feedback-positive {
-    color: var(
-      --unfolding-scenario-color-txt-feedback-positive
-    ) !important;
+    color: var(--unfolding-scenario-color-txt-feedback-positive) !important;
   }
   .text-icon-interact-positive {
-    color: var(
-      --unfolding-scenario-color-icon-interact-positive
-    ) !important;
+    color: var(--unfolding-scenario-color-icon-interact-positive) !important;
   }
   .text-feedback-warning {
-    color: var(
-      --unfolding-scenario-color-txt-feedback-warning
-    ) !important;
+    color: var(--unfolding-scenario-color-txt-feedback-warning) !important;
   }
   .text-icon-interact-warning {
-    color: var(
-      --unfolding-scenario-color-icon-interact-warning
-    ) !important;
+    color: var(--unfolding-scenario-color-icon-interact-warning) !important;
   }
 
   // other text/background utility classes, used by various elements
   .text-interact-headings {
-    color: var(
-      --unfolding-scenario-color-txt-interact-headings
-    ) !important;
+    color: var(--unfolding-scenario-color-txt-interact-headings) !important;
   }
 
   .text-interact-accent {
@@ -320,9 +302,7 @@
   }
 
   .text-interact-content {
-    color: var(
-      --unfolding-scenario-color-txt-interact-content
-    ) !important;
+    color: var(--unfolding-scenario-color-txt-interact-content) !important;
   }
 
   .text-interact-content-inverse {
@@ -344,9 +324,7 @@
   }
 
   .text-icon-action-sec-neutral {
-    color: var(
-      --unfolding-scenario-color-icon-action-sec-neutral
-    ) !important;
+    color: var(--unfolding-scenario-color-icon-action-sec-neutral) !important;
   }
 
   .bg-interact-raised-emphasis {
@@ -362,15 +340,11 @@
   }
 
   .bg-emphasis {
-    background-color: var(
-      --unfolding-scenario-color-bg-emphasis
-    ) !important;
+    background-color: var(--unfolding-scenario-color-bg-emphasis) !important;
   }
 
   .bg-icon-default {
-    background-color: var(
-      --unfolding-scenario-color-icon-default
-    ) !important;
+    background-color: var(--unfolding-scenario-color-icon-default) !important;
   }
 
   .bg-interact-default {
