@@ -1,12 +1,8 @@
-import {
-  initializeStyleDictionary,
-  getTokensStudioTransforms,
-} from '@openedx/paragon/tokens/style-dictionary.js';
+import { getTokensStudioTransforms, initializeStyleDictionary, } from '@openedx/paragon/tokens/style-dictionary.js';
 
 import * as fs from 'node:fs';
-import path from 'path';
-import { fileURLToPath } from 'url';
-import { dirname } from 'path';
+import path, { dirname } from 'path';
+import { fileURLToPath, pathToFileURL } from 'url';
 
 const paragonPackageDir = dirname(
   fileURLToPath(import.meta.resolve('@openedx/paragon/package.json')),
@@ -16,14 +12,8 @@ const StyleDictionary = await initializeStyleDictionary({
   themes: ['light'],
 });
 
+// Common base configuration for building tokens
 const baseConfig = {
-  hooks: {
-    preprocessors: {
-      log: (dictionary) => (
-        console.dir(dictionary.size['border'], { depth: null }), dictionary
-      ),
-    },
-  },
   include: [
     // Load all core Paragon tokens
     path.resolve(paragonPackageDir, 'tokens/src/core/**/*.json'),
@@ -31,13 +21,13 @@ const baseConfig = {
     path.resolve(paragonPackageDir, `tokens/src/themes/light/**/*.json`),
     path.resolve(paragonPackageDir, `tokens/src/themes/light/**/*.toml`),
   ],
+  // This enables support to using TOML files for tokens
   parsers: ['toml-parser'],
   preprocessors: [
     // Checks for tokens that our tokens reference and annotates them so they
     // are included in the output.
     'pgn-annotate-token-extensions-with-references',
     'tokens-studio',
-    // "log"
   ],
   expand: {
     typesMap: (await getTokensStudioTransforms()).expandTypesMap,
@@ -57,6 +47,9 @@ const baseConfig = {
   },
 };
 
+/**
+ * Build a JSON file with all the data about tokens for the documentation to use
+ */
 async function buildDocsJson() {
   const config = {
     ...baseConfig,
@@ -82,6 +75,8 @@ async function buildDocsJson() {
         },
       },
     },
+    // For the documentation, we read all token files and figure out which block
+    // and palette it's for using the path.
     source: [
       `./**/tokens/default.toml`,
       `./**/tokens/default/*.toml`,
@@ -95,6 +90,8 @@ async function buildDocsJson() {
           {
             destination: 'tokens.json',
             format: 'jsonDocs',
+            // We only want to document the tokens that we've defined which are
+            // marked with `isSource`
             filter: (token) => token.isSource,
           },
         ],
@@ -106,19 +103,34 @@ async function buildDocsJson() {
   await sd.buildAllPlatforms();
 }
 
-async function buildPalettes(block, palettes) {
-  await Promise.all(
-    palettes.map(async (palette) => {
-      const config = getPaletteStyleDictionaryConfig(block, palette);
-      const sd = new StyleDictionary(config);
-      await sd.cleanAllPlatforms();
-      await sd.buildAllPlatforms();
-    }),
-  );
+async function buildPalettes(block) {
+  if (block.palettes.length > 0) {
+    await Promise.all(
+      block.palettes.map(async ({
+        id,
+        label
+      }) => {
+        const config = getPaletteStyleDictionaryConfig(block, id);
+        const sd = new StyleDictionary(config);
+        await sd.cleanAllPlatforms();
+        await sd.buildAllPlatforms();
+      }),
+    );
+    const indexContents = block.palettes.map(({
+      id,
+      name
+    }) => (
+      `@import "${id}.css"; /* ${name} Palette */`
+    )).join('\n');
+    await fs.promises.writeFile(
+      `${block.path}/styles/palettes/index.css`,
+      indexContents,
+    );
+  }
 }
 
-async function buildBlock(block, palettes) {
-  await buildPalettes(block, palettes);
+async function buildBlock(block) {
+  await buildPalettes(block);
 
   const config = getXBlockStyleDictionaryConfig(block);
   const sd = new StyleDictionary(config);
@@ -126,35 +138,11 @@ async function buildBlock(block, palettes) {
   await sd.buildAllPlatforms();
 }
 
-async function main() {
-  const blockPalettes = (
-    await Array.fromAsync(fs.promises.glob('./**/tokens/palettes/*.toml'))
-  ).map((path) => {
-    const [block, palette] = path.split('/tokens/palettes/');
-    return { block, palette: palette.replace('.toml', '') };
-  });
-
-  const blocks = [...new Set(blockPalettes.map(({ block }) => block))];
-
-  await Promise.all(
-    blocks.map(async (block) => [
-      block,
-      await buildBlock(
-        block,
-        blockPalettes
-          .filter(({ block: b }) => b === block)
-          .map(({ palette }) => palette),
-      ),
-    ]),
-  );
-  await buildDocsJson();
-}
-
 const getXBlockStyleDictionaryConfig = (block) => ({
   ...baseConfig,
   source: [
-    `./${block}/tokens/default.toml`,
-    `./${block}/tokens/default/*.toml`,
+    `./${block.path}/tokens/default.toml`,
+    `./${block.path}/tokens/default/*.toml`,
   ],
   platforms: {
     css: {
@@ -162,10 +150,10 @@ const getXBlockStyleDictionaryConfig = (block) => ({
       files: [
         {
           format: 'css/variables',
-          destination: `${block}/styles/variables.css`,
+          destination: `${block.path}/styles/variables.css`,
           filter: 'isSource',
           options: {
-            selector: `.${block}`,
+            selector: `.${block.path}`,
             outputReferences: true,
           },
         },
@@ -176,17 +164,17 @@ const getXBlockStyleDictionaryConfig = (block) => ({
 
 const getPaletteStyleDictionaryConfig = (block, palette) => ({
   ...baseConfig,
-  source: [`./${block}/tokens/palettes/${palette}.toml`],
+  source: [`./${block.path}/tokens/palettes/${palette}.toml`],
   platforms: {
     css: {
       ...baseConfig.platforms.css,
       files: [
         {
           format: 'css/variables',
-          destination: `${block}/styles/palettes/${palette}.css`,
+          destination: `${block.path}/styles/palettes/${palette}.css`,
           filter: 'isSource',
           options: {
-            selector: `.palette-${palette}`,
+            selector: block.paletteSelector(palette),
             outputReferences: true,
           },
         },
@@ -194,5 +182,40 @@ const getPaletteStyleDictionaryConfig = (block, palette) => ({
     },
   },
 });
+
+async function main() {
+  const xBlocksFiles = (
+    await Array.fromAsync(fs.promises.glob('./**/xblock.json'))
+  );
+  const xblocks = await Promise.all(xBlocksFiles.map(async (configPath) => {
+    const pathDir = path.dirname(configPath);
+    const blockData = (await import(pathToFileURL(path.resolve(configPath)), { with: { type: 'json' } })).default;
+    const palettesConfigPath = path.resolve(pathDir, 'palettes.ts');
+    let palettes = [];
+    let paletteSelector = (pId) => `.palette-${pId}`;
+    if (fs.existsSync(palettesConfigPath)) {
+      try {
+        const paletteConfig = (await import(pathToFileURL(palettesConfigPath)));
+        palettes = paletteConfig.COLOR_PALETTES;
+        paletteSelector = paletteConfig?.paletteSelector ?? paletteSelector;
+      } catch (e) {
+        console.error(`Error importing palettes for ${pathDir}: ${e}`);
+      }
+    }
+    return ({
+      path: pathDir,
+      palettes,
+      paletteSelector,
+      ...blockData,
+    });
+  }));
+
+  await Promise.all(
+    xblocks.map(async (block) => await buildBlock(
+      block,
+    )),
+  );
+  await buildDocsJson();
+}
 
 await main();
