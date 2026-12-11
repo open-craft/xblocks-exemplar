@@ -149,7 +149,8 @@ describe('StudentUI', () => {
     expect(container.querySelector('.col-lg-10')).not.toBeInTheDocument();
   });
 
-  it('renders cards with position indicators', () => {
+  // The dot indicators show the current card, so cards carry no position counter.
+  it('renders no card position counter', () => {
     render(
       <StudentUI
         runtime={mockRuntime}
@@ -159,23 +160,8 @@ describe('StudentUI', () => {
         }}
       />,
     );
-    expect(screen.getByText('1 / 3')).toBeInTheDocument();
-    expect(screen.getByText('2 / 3')).toBeInTheDocument();
-    expect(screen.getByText('3 / 3')).toBeInTheDocument();
-  });
-
-  it('renders cards without position indicators when numbering is disabled', () => {
-    render(
-      <StudentUI
-        runtime={mockRuntime}
-        initData={{
-          cards: mockCards,
-          displayName: 'Test',
-          disableNumbering: true,
-        }}
-      />,
-    );
-    expect(screen.queryAllByText(/\d \/ \d/)).toHaveLength(0);
+    expect(screen.queryAllByText(/\d+ \/ \d+/)).toHaveLength(0);
+    expect(screen.getAllByText(/Card \d/)).toHaveLength(3);
   });
 
   it('renders no cards when cards array is empty', () => {
