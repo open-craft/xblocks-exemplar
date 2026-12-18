@@ -7,6 +7,7 @@ import {
   Button,
   Icon,
   IconButton,
+  Sticky,
   useWindowSize,
 } from '@openedx/paragon';
 import {
@@ -36,8 +37,8 @@ export const OptionFeedback = ({
   const width = windowSize.width || window.innerWidth;
   const isMobile = width < breakpoints.extraSmall.maxWidth!;
   return (
-    <div className="option-feedback-wrapper bg-interact-raised p-4">
-      <div className="w-100 h-100 position-relative d-flex flex-column justify-content-center">
+    <div className="option-feedback-wrapper">
+      <div className="option-feedback-wrapper-inner">
         <h5 className="text-interact-headings">{option.value}</h5>
         <OptionFeedbackContent option={option} />
         <IconButton
@@ -47,19 +48,19 @@ export const OptionFeedback = ({
           onClick={onReturn}
         />
         {interactionType == 'SelectOne' && (
-          <div
-            className="position-absolute w-100 text-right"
-            style={{ bottom: 0 }}
+          <Sticky
+            className={isMobile ? '' : 'justify-content-end'}
+            position="bottom"
           >
             <Button
               variant="primary"
-              className={`${isMobile ? 'w-100' : ''}`}
+              className={`${isMobile ? 'w-100' : ''} mb-4`}
               disabled={!isContinueEnabled}
               onClick={onContinue}
             >
               Continue
             </Button>
-          </div>
+          </Sticky>
         )}
       </div>
     </div>
