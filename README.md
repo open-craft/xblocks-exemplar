@@ -6,7 +6,7 @@ A collection of related XBlocks.
 
 - **Card Carousel XBlock**: an XBlock that can present a list of cards in a Carousel. The cards support multiple layouts for presenting the content.
 - **Card Grid XBlock**: an XBlock that renders a grid of cards.
-- **Cover XBlock**: an aesthetically pleasing block intended for use as a section introduction.
+- **Cover XBlock**: opens a page and shows learners where they are in the course; the author picks the page type (course, section or lesson introduction, summaries, tests, unit, career readiness or separator), which sets the layout.
 - **External Resources XBlock**: an XBlock that lists curated external resources (type, publisher and expected time) that learners can mark as read.
 - **Ideas Overview XBlock**: an XBlock that renders a grid of dot-point ideas.
 - **Keypoint XBlock:** a sleek looking glossary xblock, which helps to list down keypoint and defination.
@@ -75,6 +75,21 @@ from tutor import hooks
 
 hooks.Filters.ENV_PATCHES.add_item(
     ("openedx-cms-common-settings", "ENABLE_XBLOCK_JSON_EDITING = True")
+)
+```
+
+### Cover logo
+
+The Cover XBlock's course introduction can show a logo above the title.
+Set `COVERBLOCK_LOGO_URL` to the logo's URL in both the LMS and CMS Django settings.
+The logo sits on a dark photo or color, so use a light version.
+With Tutor, patch `openedx-common-settings`:
+
+```python
+from tutor import hooks
+
+hooks.Filters.ENV_PATCHES.add_item(
+    ("openedx-common-settings", 'COVERBLOCK_LOGO_URL = "https://example.com/logo.svg"')
 )
 ```
 

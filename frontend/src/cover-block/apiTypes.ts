@@ -11,25 +11,47 @@
 export interface CoverBlockFields {
   display_name: string;
   variant: Variant;
-  top_header: string;
-  top_header_color: string;
+  top_header?: string;
   main_header: string;
-  main_header_color: string;
-  subheader: string;
-  subheader_color: string;
-  description: string;
-  description_color: string;
-  media_url: string;
-  media_alt_text: string;
+  breadcrumb_parent?: string;
+  breadcrumb_current?: string;
+  context?: string;
+  description?: string;
+  media_url?: string;
+  media_alt_text?: string;
+  image_decorative?: boolean;
   image_position?: ImagePosition;
+  align?: Align | null;
+  background?: Background;
+  subheader?: string;
+  top_header_color?: string;
+  main_header_color?: string;
+  subheader_color?: string;
+  description_color?: string;
 }
 
 export const enum Variant {
-  section = "section",
   course = "course",
-  separator = "separator"
+  section = "section",
+  separator = "separator",
+  course_conclusion = "course_conclusion",
+  section_summary = "section_summary",
+  section_test = "section_test",
+  lesson_intro = "lesson_intro",
+  lesson_summary = "lesson_summary",
+  lesson_quiz = "lesson_quiz",
+  lesson_unit = "lesson_unit",
+  career_readiness = "career_readiness"
 }
 export const enum ImagePosition {
   left = "left",
   right = "right"
+}
+export const enum Align {
+  left = "left",
+  center = "center"
+}
+export const enum Background {
+  image = "image",
+  color = "color"
 }

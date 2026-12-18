@@ -6,7 +6,7 @@ import type { CSSProperties } from 'react';
  * Converts a hex color value into a CSSProperties object.
  * Only accepts 6-digit hex colors (e.g. #a1b2c3); anything else is logged as an error and ignored.
  */
-export const deriveColor = (name: string, value: string): CSSProperties => {
+export const deriveColor = (name: string, value?: string): CSSProperties => {
   if (!value) {
     return {};
   }

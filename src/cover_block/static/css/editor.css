@@ -1,0 +1,43 @@
+.modal-window.modal-type-cover {
+    position: fixed !important;
+    top: 3vh !important;
+    left: max(2vw, calc(50vw - 720px)) !important;
+    display: flex;
+    flex-direction: column;
+    width: min(96vw, 1440px) !important;
+    max-width: none !important;
+    height: 94vh;
+}
+
+.modal-type-cover .edit-xblock-modal,
+.modal-type-cover .modal-content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.modal-type-cover .modal-content {
+    max-height: none !important;
+    margin: 0;
+    overflow: hidden;
+}
+
+.modal-type-cover .xblock-editor {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.xblock-studio_view-cover {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+}
+
+html:has(.modal-type-cover),
+html:has(.modal-type-cover) body {
+    overscroll-behavior: none;
+}
