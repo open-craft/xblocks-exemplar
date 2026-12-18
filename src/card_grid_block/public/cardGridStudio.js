@@ -57913,19 +57913,21 @@ var xw = (0, N.forwardRef)(({ show: e, close: t, alignRight: n, ...r }, i) => /*
 }));
 xw.displayName = "IconSelectorMenu";
 var Sw = /* @__PURE__ */ "search.home.info.check_circle.delete.visibility.book.favorite.description.lock.schedule.language.help_outline.verified.face.thumb_up.filter_alt.dashboard.event.fingerprint.list.help.paid.assignment.question_answer.article.lightbulb.credit_card.account_balance.trending_up".split(".");
-function Cw({ currentIcon: e, onIconSelected: t }) {
-	let [n, r] = (0, N.useState)(0), i = (0, N.useId)();
-	return /* @__PURE__ */ (0, I.jsxs)(Pf, {
+function Cw({ currentIcon: e, onIconSelected: t, ...n }) {
+	let [r, i] = (0, N.useState)(0), a = (0, N.useId)(), o;
+	return n["aria-label"] && (o = !0), /* @__PURE__ */ (0, I.jsxs)(Pf, {
 		onToggle: (e) => {
-			e && r((e) => e + 1);
+			e && i((e) => e + 1);
 		},
 		children: [/* @__PURE__ */ (0, I.jsx)(Pf.Toggle, {
 			as: bw,
 			variant: e ? "outline-dark" : "success",
 			className: "d-block icon-selector pb-1",
-			id: i,
+			id: a,
+			...n,
 			children: /* @__PURE__ */ (0, I.jsx)("span", {
 				className: "material-icons-outlined mb-0",
+				"aria-hidden": o,
 				children: e || "add"
 			})
 		}), /* @__PURE__ */ (0, I.jsx)(Pf.Menu, {
@@ -57940,7 +57942,7 @@ function Cw({ currentIcon: e, onIconSelected: t }) {
 					selectedIcon: e,
 					onSelect: t,
 					itemAs: Pf.Item
-				}, n)
+				}, r)
 			})
 		})]
 	});
@@ -58297,66 +58299,73 @@ var Nw = {
 	CONTENT_HIGHLIGHT: jw,
 	HOVER_LIST: Tw
 };
-function Pw({ cardIndex: e, enableImagePosition: t }) {
-	let { values: n, handleChange: r, handleBlur: i, setFieldValue: a } = Ax(), o = n.cards[e], s = `cards[${e}]`, c = !!(o?.ctaLink && o?.ctaLabel), [l, u] = (0, N.useState)(c), d = o.secondaryContent?.kind, f = d && d !== "TEXT_ONLY" ? Nw[d] : null;
+function Pw({ cardIndex: e, enableImagePosition: t, beforeTitle: n }) {
+	let { values: r, handleChange: i, handleBlur: a, setFieldValue: o } = Ax(), s = r.cards[e], c = `cards[${e}]`, l = !!(s?.ctaLink && s?.ctaLabel), [u, d] = (0, N.useState)(l), f = s.secondaryContent?.kind, p = f && f !== "TEXT_ONLY" ? Nw[f] : null;
 	return (0, N.useEffect)(() => {
-		u(c);
-	}, [c]), /* @__PURE__ */ (0, I.jsxs)("div", {
+		d(l);
+	}, [l]), /* @__PURE__ */ (0, I.jsxs)("div", {
 		className: "row mt-5",
 		children: [/* @__PURE__ */ (0, I.jsxs)("div", {
-			className: f ? "col border-right" : "col",
+			className: p ? "col border-right" : "col",
 			children: [
+				n,
 				/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Title" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
-					name: `${s}.title`,
-					value: o.title,
-					onChange: r,
-					onBlur: i
+					name: `${c}.title`,
+					value: s.title,
+					onChange: i,
+					onBlur: a
 				})] }),
 				/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Subtitle" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
-					name: `${s}.subtitle`,
-					value: o.subtitle,
-					onChange: r,
-					onBlur: i
+					name: `${c}.subtitle`,
+					value: s.subtitle,
+					onChange: i,
+					onBlur: a
 				})] }),
-				o.secondaryContent?.kind !== "HOVER_LIST" && /* @__PURE__ */ (0, I.jsxs)(I.Fragment, { children: [
+				s.secondaryContent?.kind !== "HOVER_LIST" && /* @__PURE__ */ (0, I.jsxs)(I.Fragment, { children: [
 					/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Body Content" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
 						as: "textarea",
 						autoResize: !0,
-						name: `${s}.description`,
-						value: o?.description ?? "",
-						onChange: r,
-						onBlur: i
+						name: `${c}.description`,
+						value: s?.description ?? "",
+						onChange: i,
+						onBlur: a
 					})] }),
 					/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Checkbox, {
-						checked: l,
+						checked: u,
 						onChange: (e) => {
-							u(e.currentTarget.checked), e.currentTarget.checked || (a(`${s}.ctaLabel`, ""), a(`${s}.ctaLink`, ""));
+							d(e.currentTarget.checked), e.currentTarget.checked || (o(`${c}.ctaLabel`, ""), o(`${c}.ctaLink`, ""));
 						},
 						children: "Add a button"
 					}), /* @__PURE__ */ (0, I.jsx)(Y.Text, { children: "Link to another page or resource" })] }),
-					l && /* @__PURE__ */ (0, I.jsxs)(I.Fragment, { children: [/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Button Label" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
-						name: `${s}.ctaLabel`,
-						value: o?.ctaLabel ?? "",
-						onChange: r
+					u && /* @__PURE__ */ (0, I.jsxs)(I.Fragment, { children: [/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Button Label" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
+						name: `${c}.ctaLabel`,
+						value: s?.ctaLabel ?? "",
+						onChange: i
 					})] }), /* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Button Link" }), /* @__PURE__ */ (0, I.jsx)(Y.Control, {
-						name: `${s}.ctaLink`,
-						value: o?.ctaLink ?? "",
-						onChange: r
+						name: `${c}.ctaLink`,
+						value: s?.ctaLink ?? "",
+						onChange: i
 					})] })] })
 				] })
 			]
-		}), f && /* @__PURE__ */ (0, I.jsx)("div", {
+		}), p && /* @__PURE__ */ (0, I.jsx)("div", {
 			className: "col",
-			children: /* @__PURE__ */ (0, I.jsx)(f, {
+			children: /* @__PURE__ */ (0, I.jsx)(p, {
 				cardIndex: e,
 				enableImagePosition: t
 			})
 		})]
 	});
 }
-function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = !1 }) {
-	let { values: r, setFieldValue: i, handleChange: a, handleBlur: o } = Ax(), s = r.cards[e], c = `cards[${e}]`, l = s.orientation;
-	return /* @__PURE__ */ (0, I.jsxs)("div", { children: [
+function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = !1, beforeTitle: r }) {
+	let { values: i, setFieldValue: a, handleChange: o, handleBlur: s } = Ax(), c = i.cards[e], l = `cards[${e}]`, u = c.orientation, d = (e) => {
+		a(`${l}.cardType`, e.currentTarget.value), a(`${l}.secondaryContent`, Mw(e.currentTarget.value));
+	}, f = r;
+	return c.secondaryContent?.kind && (f = /* @__PURE__ */ (0, I.jsx)(Pw, {
+		cardIndex: e,
+		enableImagePosition: n,
+		beforeTitle: r
+	})), /* @__PURE__ */ (0, I.jsxs)("div", { children: [
 		/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [
 			/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Card Name" }),
 			/* @__PURE__ */ (0, I.jsx)(Y.Text, {
@@ -58364,10 +58373,10 @@ function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = 
 				children: "Name of the card in Studio"
 			}),
 			/* @__PURE__ */ (0, I.jsx)(Y.Control, {
-				name: `${c}.name`,
-				value: s.name,
-				onChange: a,
-				onBlur: o
+				name: `${l}.name`,
+				value: c.name,
+				onChange: o,
+				onBlur: s
 			})
 		] }),
 		t && /* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [
@@ -58378,8 +58387,8 @@ function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = 
 				gap: 4,
 				children: [/* @__PURE__ */ (0, I.jsxs)(T, {
 					className: "flex flex-column mt-4 p-4",
-					variant: l === "VERTICAL" ? "outline-success" : "outline-secondary",
-					onClick: () => i(`${c}.orientation`, "VERTICAL"),
+					variant: u === "VERTICAL" ? "outline-success" : "outline-secondary",
+					onClick: () => a(`${l}.orientation`, "VERTICAL"),
 					children: [
 						/* @__PURE__ */ (0, I.jsx)("p", { children: /* @__PURE__ */ (0, I.jsx)("span", {
 							className: "material-icons-outlined",
@@ -58396,8 +58405,8 @@ function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = 
 					]
 				}), /* @__PURE__ */ (0, I.jsxs)(T, {
 					className: "flex flex-column mt-4 p-4",
-					variant: l === "HORIZONTAL" ? "outline-success" : "outline-secondary",
-					onClick: () => i(`${c}.orientation`, "HORIZONTAL"),
+					variant: u === "HORIZONTAL" ? "outline-success" : "outline-secondary",
+					onClick: () => a(`${l}.orientation`, "HORIZONTAL"),
 					children: [
 						/* @__PURE__ */ (0, I.jsx)("p", { children: /* @__PURE__ */ (0, I.jsx)("span", {
 							className: "material-icons-outlined",
@@ -58417,12 +58426,10 @@ function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = 
 		] }),
 		/* @__PURE__ */ (0, I.jsxs)(Y.Group, { children: [/* @__PURE__ */ (0, I.jsx)(Y.Label, { children: "Supporting Content" }), /* @__PURE__ */ (0, I.jsxs)(Y.Control, {
 			as: "select",
-			name: `${c}.cardType`,
-			value: s.secondaryContent?.kind ?? "UNKNOWN",
-			onChange: (e) => {
-				i(`${c}.cardType`, e.currentTarget.value), i(`${c}.secondaryContent`, Mw(e.currentTarget.value));
-			},
-			onBlur: o,
+			name: `${l}.cardType`,
+			value: c.secondaryContent?.kind ?? "UNKNOWN",
+			onChange: d,
+			onBlur: s,
 			children: [
 				/* @__PURE__ */ (0, I.jsx)("option", {
 					value: "UNKNOWN",
@@ -58450,10 +58457,7 @@ function Fw({ cardIndex: e, enableOrientation: t = !1, enableImagePosition: n = 
 				})
 			]
 		})] }),
-		s.secondaryContent?.kind && /* @__PURE__ */ (0, I.jsx)(Pw, {
-			cardIndex: e,
-			enableImagePosition: n
-		})
+		f
 	] });
 }
 // node_modules/.pnpm/@preact+signals-core@1.14.5/node_modules/@preact/signals-core/dist/signals-core.module.js
@@ -62735,13 +62739,13 @@ function KI({ id: e, cardName: t, index: n, active: r, canDelete: i, onSelect: a
 		})]
 	});
 }
-function qI({ enableCardOrientation: e = !1, enableImagePosition: t = !1 }) {
-	let { values: n, setFieldValue: r } = Ax(), [i, a] = (0, N.useState)(0);
+function qI({ enableCardOrientation: e = !1, enableImagePosition: t = !1, renderBeforeTitle: n }) {
+	let { values: r, setFieldValue: i } = Ax(), [a, o] = (0, N.useState)(0);
 	return /* @__PURE__ */ (0, I.jsx)(KF, {
-		onDragOver: (e) => r("cards", WI(n.cards, e)),
+		onDragOver: (e) => i("cards", WI(r.cards, e)),
 		children: /* @__PURE__ */ (0, I.jsx)(lS, {
 			name: "cards",
-			children: ({ push: r, remove: o }) => /* @__PURE__ */ (0, I.jsxs)("div", {
+			children: ({ push: i, remove: s }) => /* @__PURE__ */ (0, I.jsxs)("div", {
 				className: "row m-0 carousel-editor",
 				children: [/* @__PURE__ */ (0, I.jsxs)("div", {
 					className: "col-3 p-2 border-right",
@@ -62749,29 +62753,30 @@ function qI({ enableCardOrientation: e = !1, enableImagePosition: t = !1 }) {
 						variant: "primary",
 						iconBefore: yo,
 						onClick: () => {
-							r(GI(n.cards, e ? { orientation: "HORIZONTAL" } : {})), a(n.cards.length);
+							i(GI(r.cards, e ? { orientation: "HORIZONTAL" } : {})), o(r.cards.length);
 						},
 						children: "Add Card"
 					}), /* @__PURE__ */ (0, I.jsx)("div", {
 						className: "mt-4",
-						children: n.cards.map((e, t) => /* @__PURE__ */ (0, I.jsx)(KI, {
+						children: r.cards.map((e, t) => /* @__PURE__ */ (0, I.jsx)(KI, {
 							id: e.id,
 							cardName: e.name || `Card #${e.id}`,
 							index: t,
-							active: i === t,
-							canDelete: n.cards.length > 1,
-							onSelect: () => a(t),
+							active: a === t,
+							canDelete: r.cards.length > 1,
+							onSelect: () => o(t),
 							onDelete: () => {
-								o(t), a((e) => Math.min(e, n.cards.length - 2));
+								s(t), o((e) => Math.min(e, r.cards.length - 2));
 							}
 						}, e.id))
 					})]
 				}), /* @__PURE__ */ (0, I.jsx)("div", {
 					className: "col-9 p-4",
-					children: n.cards.length > 0 && /* @__PURE__ */ (0, I.jsx)(Fw, {
-						cardIndex: i,
+					children: r.cards.length > 0 && /* @__PURE__ */ (0, I.jsx)(Fw, {
+						cardIndex: a,
 						enableOrientation: e,
-						enableImagePosition: t
+						enableImagePosition: t,
+						beforeTitle: n?.(a)
 					})
 				})]
 			})
