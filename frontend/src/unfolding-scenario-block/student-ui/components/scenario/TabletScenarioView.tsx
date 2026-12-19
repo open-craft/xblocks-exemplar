@@ -32,7 +32,7 @@ export const TabletScenarioView = ({
       style={{ overflowX: 'hidden' }}
     >
       <div
-        className={`w-100 h-100 position-absolute p-4 d-flex flex-column ${activeOptionIndex !== null ? 'active' : ''} tablet-options-pane tablet-options-pane-1`}
+        className={`w-100 position-absolute p-4 d-flex flex-column ${activeOptionIndex !== null ? 'active' : ''} tablet-options-pane tablet-options-pane-1`}
       >
         <div>
           <h5 className="text-interact-accent">{scenario.heading}</h5>
@@ -80,7 +80,7 @@ export const TabletScenarioView = ({
         )}
       </div>
       <div
-        className={`w-100 h-100 position-absolute d-flex flex-column justify-content-center p-3 m-3 bg-interact-raised ${activeOptionIndex !== null ? 'active' : ''} tablet-options-pane tablet-options-pane-2`}
+        className={`w-100 position-absolute d-flex flex-column justify-content-center p-3 m-3 bg-interact-raised ${activeOptionIndex !== null ? 'active' : ''} tablet-options-pane tablet-options-pane-2`}
       >
         {activeOptionIndex !== null && (
           <>

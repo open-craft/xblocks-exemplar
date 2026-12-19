@@ -112,43 +112,45 @@ const ScenarioOptions = ({
   onSelectOption,
   onBack,
 }: ScenarioOptionsProps) => (
-  <div className="p-4 h-100 w-100 d-flex flex-column bg-interact-default">
-    <IconButton
-      className="text-icon-action-sec-neutral"
-      src={KeyboardReturn}
-      alt="Return"
-      onClick={onBack}
-    />
-    <h5 className="text-interact-headings">{scenario.prompt}</h5>
-    <div className="d-flex flex-column flex-grow-1">
-      {scenario.options.map((option, i) => (
-        <OptionComponent
-          active={activeOptionIndex === i}
-          onClick={() => onSelectOption(i)}
-          preSelected={preSelectedOptions.has(i)}
-        >
-          {option.value}
-        </OptionComponent>
-      ))}
-    </div>
-    {interactionType != 'SelectOne' && (
-      <Button
-        variant="primary"
-        className="w-100"
-        disabled={!isContinueEnabled}
-        onClick={onContinue}
-      >
-        Continue
-      </Button>
-    )}
-    {activeOptionIndex !== null ? (
-      <OptionFeedback
-        interactionType={interactionType}
-        isContinueEnabled={isContinueEnabled}
-        onContinue={onContinue}
-        option={scenario.options[activeOptionIndex]}
-        onReturn={() => onSelectOption(null)}
+  <div className="mobile-options-pane">
+    <div className="mobile-options-pane-inner">
+      <IconButton
+        className="flex-shrink-0 text-icon-action-sec-neutral" // for some reason, the browser thinks it has flex-shrink: 1 by default, so we need to override it here.
+        src={KeyboardReturn}
+        alt="Return"
+        onClick={onBack}
       />
-    ) : null}
+      <h5 className="text-interact-headings">{scenario.prompt}</h5>
+      <div className="d-flex flex-column flex-grow-1">
+        {scenario.options.map((option, i) => (
+          <OptionComponent
+            active={activeOptionIndex === i}
+            onClick={() => onSelectOption(i)}
+            preSelected={preSelectedOptions.has(i)}
+          >
+            {option.value}
+          </OptionComponent>
+        ))}
+      </div>
+      {interactionType != 'SelectOne' && (
+        <Button
+          variant="primary"
+          className="w-100"
+          disabled={!isContinueEnabled}
+          onClick={onContinue}
+        >
+          Continue
+        </Button>
+      )}
+      {activeOptionIndex !== null ? (
+        <OptionFeedback
+          interactionType={interactionType}
+          isContinueEnabled={isContinueEnabled}
+          onContinue={onContinue}
+          option={scenario.options[activeOptionIndex]}
+          onReturn={() => onSelectOption(null)}
+        />
+      ) : null}
+    </div>
   </div>
 );

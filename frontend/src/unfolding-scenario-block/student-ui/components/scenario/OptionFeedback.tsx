@@ -36,8 +36,8 @@ export const OptionFeedback = ({
   const width = windowSize.width || window.innerWidth;
   const isMobile = width < breakpoints.extraSmall.maxWidth!;
   return (
-    <div className="option-feedback-wrapper bg-interact-raised p-4">
-      <div className="w-100 h-100 position-relative d-flex flex-column justify-content-center">
+    <div className="option-feedback-wrapper">
+      <div className="option-feedback-wrapper-inner">
         <h5 className="text-interact-headings">{option.value}</h5>
         <OptionFeedbackContent option={option} />
         <IconButton

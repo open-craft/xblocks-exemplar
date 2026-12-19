@@ -188,9 +188,9 @@ var R = _(), z = ({ name: e, introduction: t, onLaunch: n }) => {
 }, B = ({ option: e, interactionType: t, isContinueEnabled: n, onContinue: r, onReturn: i }) => {
 	let a = (L().width || window.innerWidth) < o.extraSmall.maxWidth;
 	return /* @__PURE__ */ (0, R.jsx)("div", {
-		className: "option-feedback-wrapper bg-interact-raised p-4",
+		className: "option-feedback-wrapper",
 		children: /* @__PURE__ */ (0, R.jsxs)("div", {
-			className: "w-100 h-100 position-relative d-flex flex-column justify-content-center",
+			className: "option-feedback-wrapper-inner",
 			children: [
 				/* @__PURE__ */ (0, R.jsx)("h5", {
 					className: "text-interact-headings",
@@ -501,88 +501,93 @@ var R = _(), z = ({ name: e, introduction: t, onLaunch: n }) => {
 			size: "lg"
 		})
 	})]
-}), oe = ({ scenario: e, activeOptionIndex: t, preSelectedOptions: n, isContinueEnabled: r, onContinue: i, onSelectOption: a }) => /* @__PURE__ */ (0, R.jsx)("div", {
-	className: "pt-3 mx-3 h-100",
-	children: /* @__PURE__ */ (0, R.jsxs)("div", {
-		className: "position-relative w-100 h-100",
-		style: { overflowX: "hidden" },
-		children: [
-			/* @__PURE__ */ (0, R.jsx)("div", {
-				className: `d-flex h-100 w-50 position-absolute align-items-center ${t === null ? "" : "active"} options-pane options-pane-1`,
-				children: /* @__PURE__ */ (0, R.jsxs)("div", { children: [
-					/* @__PURE__ */ (0, R.jsx)("h5", {
-						className: "text-interact-accent",
-						children: e.heading
-					}),
-					/* @__PURE__ */ (0, R.jsx)("div", {
-						className: "text-interact-content pb-3",
-						dangerouslySetInnerHTML: { __html: e.description }
-					}),
-					/* @__PURE__ */ (0, R.jsxs)("div", {
-						className: "d-flex align-items-center mt-3 mb-2",
-						children: [/* @__PURE__ */ (0, R.jsx)("div", {
-							className: "arrow-bubble",
-							children: /* @__PURE__ */ (0, R.jsx)(b, { src: M })
-						}), /* @__PURE__ */ (0, R.jsx)("span", {
-							className: "text-interact-headings font-size-medium font-weight-bold pl-2",
-							children: e.instructionTitle
-						})]
-					}),
-					/* @__PURE__ */ (0, R.jsx)("div", {
-						className: "text-interact-content",
-						dangerouslySetInnerHTML: { __html: e.instructionDescription }
-					})
-				] })
-			}),
-			/* @__PURE__ */ (0, R.jsxs)("div", {
-				className: `d-flex w-50 h-100 position-absolute align-items-center ${t === null ? "" : "active"} options-pane options-pane-2`,
-				children: [t !== null && /* @__PURE__ */ (0, R.jsx)("div", {
-					className: "d-flex mr-3 align-items-center",
-					children: /* @__PURE__ */ (0, R.jsx)(l, {
-						className: "text-icon-action-sec-neutral",
-						src: N,
-						alt: "Return",
-						onClick: () => a(null)
-					})
-				}), /* @__PURE__ */ (0, R.jsxs)("div", {
-					className: "flex-grow-1",
-					children: [
+}), oe = ({ scenario: e, activeOptionIndex: t, preSelectedOptions: n, isContinueEnabled: r, onContinue: i, onSelectOption: a }) => {
+	let o = t !== null;
+	return /* @__PURE__ */ (0, R.jsx)("div", {
+		className: "h-100",
+		children: /* @__PURE__ */ (0, R.jsxs)("div", {
+			className: "position-relative w-100 h-100",
+			style: { overflowX: "hidden" },
+			children: [
+				/* @__PURE__ */ (0, R.jsx)("div", {
+					className: `d-flex w-50 p-4 position-absolute align-items-center ${o ? "active" : ""} options-pane options-pane-1`,
+					children: /* @__PURE__ */ (0, R.jsxs)("div", { children: [
 						/* @__PURE__ */ (0, R.jsx)("h5", {
-							className: "text-interact-headings",
-							children: e.prompt
+							className: "text-interact-accent",
+							children: e.heading
 						}),
 						/* @__PURE__ */ (0, R.jsx)("div", {
-							className: "d-flex flex-column flex-grow-1",
-							children: e.options.map((e, r) => /* @__PURE__ */ (0, R.jsx)(X, {
-								active: t === r,
-								onClick: () => a(r),
-								preSelected: n.has(r),
-								children: e.value
-							}))
+							className: "text-interact-content pb-3",
+							dangerouslySetInnerHTML: { __html: e.description }
+						}),
+						/* @__PURE__ */ (0, R.jsxs)("div", {
+							className: "d-flex align-items-center mt-3 mb-2",
+							children: [/* @__PURE__ */ (0, R.jsx)("div", {
+								className: "arrow-bubble",
+								children: /* @__PURE__ */ (0, R.jsx)(b, { src: M })
+							}), /* @__PURE__ */ (0, R.jsx)("span", {
+								className: "text-interact-headings font-size-medium font-weight-bold pl-2",
+								children: e.instructionTitle
+							})]
 						}),
 						/* @__PURE__ */ (0, R.jsx)("div", {
-							className: "d-flex justify-content-end",
-							children: /* @__PURE__ */ (0, R.jsx)(f, {
-								variant: "primary",
-								disabled: !r,
-								onClick: i,
-								children: "Continue"
-							})
+							className: "text-interact-content",
+							dangerouslySetInnerHTML: { __html: e.instructionDescription }
 						})
-					]
-				})]
-			}),
-			/* @__PURE__ */ (0, R.jsx)("div", {
-				className: `w-50 h-100 p-6 position-absolute d-flex flex-column align-items-start justify-content-center ${t === null ? "" : "active"} options-pane options-pane-3`,
-				children: t === null ? null : /* @__PURE__ */ (0, R.jsx)(V, { option: e.options[t] })
-			})
-		]
-	})
-}), se = ({ interactionType: e, scenario: t, activeOptionIndex: n, preSelectedOptions: r, isContinueEnabled: i, onContinue: a, onSelectOption: o }) => /* @__PURE__ */ (0, R.jsxs)("div", {
+					] })
+				}),
+				/* @__PURE__ */ (0, R.jsxs)("div", {
+					className: `d-flex flex-column w-50 p-4 position-absolute ${o ? "active" : ""} options-pane options-pane-2`,
+					children: [/* @__PURE__ */ (0, R.jsx)("div", {
+						className: "flex-grow-1 d-flex flex-column justify-content-center",
+						children: /* @__PURE__ */ (0, R.jsxs)("div", {
+							className: "d-flex",
+							children: [o && /* @__PURE__ */ (0, R.jsx)("div", {
+								className: "d-flex mr-3 align-items-center",
+								children: /* @__PURE__ */ (0, R.jsx)(l, {
+									className: "text-icon-action-sec-neutral",
+									src: N,
+									alt: "Return",
+									onClick: () => a(null)
+								})
+							}), /* @__PURE__ */ (0, R.jsxs)("div", {
+								className: "flex-grow-1",
+								children: [/* @__PURE__ */ (0, R.jsx)("h5", {
+									className: "text-interact-headings",
+									children: e.prompt
+								}), /* @__PURE__ */ (0, R.jsx)("div", {
+									className: "d-flex flex-column",
+									children: e.options.map((e, r) => /* @__PURE__ */ (0, R.jsx)(X, {
+										active: t === r,
+										onClick: () => a(r),
+										preSelected: n.has(r),
+										children: e.value
+									}))
+								})]
+							})]
+						})
+					}), /* @__PURE__ */ (0, R.jsx)("div", {
+						className: "d-flex justify-content-end",
+						children: /* @__PURE__ */ (0, R.jsx)(f, {
+							variant: "primary",
+							disabled: !r,
+							onClick: i,
+							children: "Continue"
+						})
+					})]
+				}),
+				/* @__PURE__ */ (0, R.jsx)("div", {
+					className: `w-50 p-6 position-absolute d-flex flex-column align-items-start justify-content-center ${o ? "active" : ""} options-pane options-pane-3`,
+					children: t === null ? null : /* @__PURE__ */ (0, R.jsx)(V, { option: e.options[t] })
+				})
+			]
+		})
+	});
+}, se = ({ interactionType: e, scenario: t, activeOptionIndex: n, preSelectedOptions: r, isContinueEnabled: i, onContinue: a, onSelectOption: o }) => /* @__PURE__ */ (0, R.jsxs)("div", {
 	className: "position-relative w-100 h-100",
 	style: { overflowX: "hidden" },
 	children: [/* @__PURE__ */ (0, R.jsxs)("div", {
-		className: `w-100 h-100 position-absolute p-4 d-flex flex-column ${n === null ? "" : "active"} tablet-options-pane tablet-options-pane-1`,
+		className: `w-100 position-absolute p-4 d-flex flex-column ${n === null ? "" : "active"} tablet-options-pane tablet-options-pane-1`,
 		children: [
 			/* @__PURE__ */ (0, R.jsxs)("div", { children: [
 				/* @__PURE__ */ (0, R.jsx)("h5", {
@@ -634,7 +639,7 @@ var R = _(), z = ({ name: e, introduction: t, onLaunch: n }) => {
 			})
 		]
 	}), /* @__PURE__ */ (0, R.jsx)("div", {
-		className: `w-100 h-100 position-absolute d-flex flex-column justify-content-center p-3 m-3 bg-interact-raised ${n === null ? "" : "active"} tablet-options-pane tablet-options-pane-2`,
+		className: `w-100 position-absolute d-flex flex-column justify-content-center p-3 m-3 bg-interact-raised ${n === null ? "" : "active"} tablet-options-pane tablet-options-pane-2`,
 		children: n !== null && /* @__PURE__ */ (0, R.jsxs)(R.Fragment, { children: [/* @__PURE__ */ (0, R.jsx)(B, {
 			option: t.options[n],
 			interactionType: e,
@@ -704,43 +709,46 @@ var R = _(), z = ({ name: e, introduction: t, onLaunch: n }) => {
 			})
 		]
 	})
-}), ue = ({ interactionType: e, scenario: t, activeOptionIndex: n, preSelectedOptions: r, isContinueEnabled: i, onContinue: a, onSelectOption: o, onBack: s }) => /* @__PURE__ */ (0, R.jsxs)("div", {
-	className: "p-4 h-100 w-100 d-flex flex-column bg-interact-default",
-	children: [
-		/* @__PURE__ */ (0, R.jsx)(l, {
-			className: "text-icon-action-sec-neutral",
-			src: N,
-			alt: "Return",
-			onClick: s
-		}),
-		/* @__PURE__ */ (0, R.jsx)("h5", {
-			className: "text-interact-headings",
-			children: t.prompt
-		}),
-		/* @__PURE__ */ (0, R.jsx)("div", {
-			className: "d-flex flex-column flex-grow-1",
-			children: t.options.map((e, t) => /* @__PURE__ */ (0, R.jsx)(X, {
-				active: n === t,
-				onClick: () => o(t),
-				preSelected: r.has(t),
-				children: e.value
-			}))
-		}),
-		e != "SelectOne" && /* @__PURE__ */ (0, R.jsx)(f, {
-			variant: "primary",
-			className: "w-100",
-			disabled: !i,
-			onClick: a,
-			children: "Continue"
-		}),
-		n === null ? null : /* @__PURE__ */ (0, R.jsx)(B, {
-			interactionType: e,
-			isContinueEnabled: i,
-			onContinue: a,
-			option: t.options[n],
-			onReturn: () => o(null)
-		})
-	]
+}), ue = ({ interactionType: e, scenario: t, activeOptionIndex: n, preSelectedOptions: r, isContinueEnabled: i, onContinue: a, onSelectOption: o, onBack: s }) => /* @__PURE__ */ (0, R.jsx)("div", {
+	className: "mobile-options-pane",
+	children: /* @__PURE__ */ (0, R.jsxs)("div", {
+		className: "mobile-options-pane-inner",
+		children: [
+			/* @__PURE__ */ (0, R.jsx)(l, {
+				className: "flex-shrink-0 text-icon-action-sec-neutral",
+				src: N,
+				alt: "Return",
+				onClick: s
+			}),
+			/* @__PURE__ */ (0, R.jsx)("h5", {
+				className: "text-interact-headings",
+				children: t.prompt
+			}),
+			/* @__PURE__ */ (0, R.jsx)("div", {
+				className: "d-flex flex-column flex-grow-1",
+				children: t.options.map((e, t) => /* @__PURE__ */ (0, R.jsx)(X, {
+					active: n === t,
+					onClick: () => o(t),
+					preSelected: r.has(t),
+					children: e.value
+				}))
+			}),
+			e != "SelectOne" && /* @__PURE__ */ (0, R.jsx)(f, {
+				variant: "primary",
+				className: "w-100",
+				disabled: !i,
+				onClick: a,
+				children: "Continue"
+			}),
+			n === null ? null : /* @__PURE__ */ (0, R.jsx)(B, {
+				interactionType: e,
+				isContinueEnabled: i,
+				onContinue: a,
+				option: t.options[n],
+				onReturn: () => o(null)
+			})
+		]
+	})
 }), de = ({ interactionType: e, scenario: t, onContinue: n, onSelectOption: r }) => {
 	let i = L(), [a, s] = (0, C.useState)(null), [c, l] = (0, C.useState)(/* @__PURE__ */ new Set()), u = e == "Explore" && c.size == t.options.length || e == "SelectOne" && a !== null, d = i.width || window.innerWidth;
 	return d < o.extraSmall.maxWidth ? /* @__PURE__ */ (0, R.jsx)(ce, {
@@ -948,7 +956,7 @@ var R = _(), z = ({ name: e, introduction: t, onLaunch: n }) => {
 			}, "*");
 		}
 	})
-})), ve = ".xblock-unfolding-scenario-wrapper.us-palette-primary-navy,.us-editor .us-palette-primary-navy{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-navy,#002855);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-navy-900,#001124);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-pure-white,#fff)}.xblock-unfolding-scenario-wrapper.us-palette-primary-blue,.us-editor .us-palette-primary-blue{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-blue,#0070f0);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-blue-800,#003e84);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-pure-white,#fff)}.xblock-unfolding-scenario-wrapper.us-palette-primary-lake,.us-editor .us-palette-primary-lake{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-lake,#46b1ef);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-lake-900,#1d4a64);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-main-navy,#002855)}.unfolding-scenario-container{box-sizing:border-box;max-width:var(--pgn-exemplar-xblock-container-max-width,1280px);padding:var(--pgn-exemplar-xblock-container-padding,32px);margin:0 auto}.xblock-unfolding-scenario-wrapper{--unfolding-scenario-button-border-radius-inner:var(--unfolding-scenario-button-radius,var(--pgn-size-btn-border-radius-base,0));--unfolding-scenario-text-interact-accent-inner:var(--unfolding-scenario-text-interact-accent,#2a578d);--unfolding-scenario-color-background-interactive-inner:var(--unfolding-scenario-color-background-interactive,#8cc9d1);--unfolding-scenario-color-text-interactive-inner:var(--unfolding-scenario-color-text-interactive,#2f808e);--unfolding-scenario-color-bg-emphasis-inner:var(--unfolding-scenario-color-bg-emphasis,#223e5d);--unfolding-scenario-color-bg-main-inner:var(--unfolding-scenario-color-bg-main,#1b324a);--unfolding-scenario-color-border-interact-default-inner:var(--unfolding-scenario-color-border-interact-default,#b2d8de);--unfolding-scenario-color-border-interact-emphasis-inner:var(--unfolding-scenario-color-border-interact-emphasis,#327d8a);--unfolding-scenario-color-border-sec-action-focus-inner:var(--unfolding-scenario-color-border-sec-action-focus,#0e1d2f);--unfolding-scenario-color-icon-action-sec-default-inner:var(--unfolding-scenario-color-icon-action-sec-default,#3874bc);--unfolding-scenario-color-icon-interact-default-inner:var(--unfolding-scenario-color-icon-interact-default,#327d8a);--unfolding-scenario-color-interact-default-inner:var(--unfolding-scenario-color-interact-default,#ecf5f7);--unfolding-scenario-color-interact-emphasis-inner:var(--unfolding-scenario-color-interact-emphasis,#d9ebef);--unfolding-scenario-color-interact-raised-emphasis-inner:var(--unfolding-scenario-color-interact-raised-emphasis,#327d8a);--unfolding-scenario-color-txt-interact-content-inverse-inner:var(--unfolding-scenario-color-txt-interact-content-inverse,#fff);--unfolding-scenario-color-txt-interact-content-inner:var(--unfolding-scenario-color-txt-interact-content,#223e5d);--unfolding-scenario-color-txt-interact-headings-inner:var(--unfolding-scenario-color-txt-interact-headings,#327d8a);--unfolding-scenario-color-txt-action-prim-default-inner:var(--unfolding-scenario-color-txt-action-prim-default,#fff);--unfolding-scenario-color-txt-content-inner:var(--unfolding-scenario-color-txt-content,#fff);--unfolding-scenario-color-txt-sec-content-inner:var(--unfolding-scenario-color-txt-sec-content,#223e5d);--unfolding-scenario-color-icon-action-default-inner:var(--unfolding-scenario-color-icon-action-default,#fff);--unfolding-scenario-color-border-default-inner:var(--unfolding-scenario-color-border-default,#4e657d);--unfolding-scenario-color-interact-raised-inner:var(--unfolding-scenario-color-interact-raised,#fff);--unfolding-scenario-color-icon-inverse-inner:var(--unfolding-scenario-color-icon-inverse,#fff);--unfolding-scenario-color-icon-default-inner:var(--unfolding-scenario-color-icon-default,#8cc4ce);--unfolding-scenario-color-icon-action-sec-neutral-inner:var(--unfolding-scenario-color-icon-action-sec-neutral,#1c3a5e);--unfolding-scenario-color-txt-feedback-negative-inner:var(--unfolding-scenario-color-txt-feedback-negative,#db493d);--unfolding-scenario-color-icon-interact-negative-inner:var(--unfolding-scenario-color-icon-interact-negative,#db493d);--unfolding-scenario-color-txt-feedback-positive-inner:var(--unfolding-scenario-color-txt-feedback-positive,#149418);--unfolding-scenario-color-icon-interact-positive-inner:var(--unfolding-scenario-color-icon-interact-positive,#149418);--unfolding-scenario-color-txt-feedback-warning-inner:var(--unfolding-scenario-color-txt-feedback-warning,#ffd900);--unfolding-scenario-color-icon-interact-warning-inner:var(--unfolding-scenario-color-icon-interact-warning,#ffd900)}.xblock-unfolding-scenario-wrapper .scenario-header-title{overflow-wrap:anywhere;min-width:0}.xblock-unfolding-scenario-wrapper .btn{border-radius:var(--unfolding-scenario-button-border-radius-inner)}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name{color:var(--unfolding-scenario-color-text-interactive-inner);background-color:var(--unfolding-scenario-color-interact-emphasis-inner);border-radius:var(--pgn-spacing-spacer-base);border-bottom-left-radius:0;border-color:var(--unfolding-scenario-color-border-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name h5{color:var(--unfolding-scenario-color-text-interactive-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name .border-right{border-color:var(--unfolding-scenario-color-border-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name .pgn__icon{color:var(--unfolding-scenario-color-interact-raised-emphasis-inner);zoom:2}.xblock-unfolding-scenario-wrapper .scenario-option-btn{min-height:calc(var(--pgn-typography-line-height-base) * var(--pgn-typography-font-size-base) * 3 + var(--pgn-spacing-spacer-base) * 2);border-radius:var(--pgn-size-border-radius-sm);margin-bottom:var(--pgn-spacing-spacer-base);border:0;justify-content:flex-start;align-items:center;padding:0;display:flex;overflow:hidden}.xblock-unfolding-scenario-wrapper .scenario-option-btn.pre-selected{outline:2px solid var(--unfolding-scenario-color-border-interact-emphasis-inner)}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow{flex:0 0 calc(var(--pgn-spacing-spacer-base,16px) * 3);background-image:linear-gradient(var(--unfolding-scenario-color-interact-raised-emphasis-inner), var(--unfolding-scenario-color-interact-raised-emphasis-inner));background-position:100%;background-repeat:no-repeat;background-size:10px 100%;justify-content:center;align-self:stretch;align-items:center;display:flex}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow .pgn__icon{visibility:hidden;color:var(--unfolding-scenario-color-icon-inverse-inner)}.xblock-unfolding-scenario-wrapper .scenario-option-btn:hover .hover-arrow,.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible .hover-arrow,.xblock-unfolding-scenario-wrapper .scenario-option-btn.active .hover-arrow{background-size:100% 100%}.xblock-unfolding-scenario-wrapper .scenario-option-btn:hover .hover-arrow .pgn__icon,.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible .hover-arrow .pgn__icon,.xblock-unfolding-scenario-wrapper .scenario-option-btn.active .hover-arrow .pgn__icon{visibility:visible}.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible{outline:2px solid var(--unfolding-scenario-color-border-sec-action-focus-inner);outline-offset:2px}@media (hover:none){.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow{background-size:100% 100%}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow .pgn__icon{visibility:visible}}.xblock-unfolding-scenario-wrapper .arrow-bubble{background-color:var(--unfolding-scenario-color-interact-emphasis-inner);color:var(--unfolding-scenario-color-icon-interact-default-inner);border:1px solid var(--unfolding-scenario-color-border-interact-default-inner);border-radius:var(--pgn-spacing-spacer-base);padding:calc(var(--pgn-spacing-spacer-base) * .5);border-bottom-left-radius:0;display:inline-block}.xblock-unfolding-scenario-wrapper .options-pane{transition:left .5s}@media (prefers-reduced-motion:reduce){.xblock-unfolding-scenario-wrapper .options-pane{transition:unset}}.xblock-unfolding-scenario-wrapper .options-pane-1{left:0%}.xblock-unfolding-scenario-wrapper .options-pane-2{left:50%}.xblock-unfolding-scenario-wrapper .options-pane-3{left:100%}.xblock-unfolding-scenario-wrapper .active.options-pane-1{left:-50%}.xblock-unfolding-scenario-wrapper .active.options-pane-2{left:0%}.xblock-unfolding-scenario-wrapper .active.options-pane-3{left:50%}.xblock-unfolding-scenario-wrapper .tablet-options-pane{transition:left .5s}@media (prefers-reduced-motion:reduce){.xblock-unfolding-scenario-wrapper .tablet-options-pane{transition:unset}}.xblock-unfolding-scenario-wrapper .tablet-options-pane-1{left:0%}.xblock-unfolding-scenario-wrapper .tablet-options-pane-2{border-left:var(--pgn-spacing-spacer-3) solid var(--unfolding-scenario-color-interact-default-inner);left:100%}.xblock-unfolding-scenario-wrapper .active.tablet-options-pane-1{left:-100%}.xblock-unfolding-scenario-wrapper .active.tablet-options-pane-2{left:0%}.xblock-unfolding-scenario-wrapper .option-feedback-wrapper{z-index:var(--pgn-elevation-zindex-fixed);border-left:var(--pgn-spacing-spacer-4) solid var(--unfolding-scenario-color-interact-default-inner);width:100%;height:100%;position:fixed;inset:0}.xblock-unfolding-scenario-wrapper .outcome-option-row+.outcome-option-row{margin-top:var(--pgn-spacing-spacer-4);padding-top:var(--pgn-spacing-spacer-4);border-top:1px solid var(--unfolding-scenario-color-border-interact-default-inner)}.xblock-unfolding-scenario-wrapper .scenario-stepper-desktop{border-bottom-right-radius:var(--pgn-size-border-radius-lg);border-bottom-left-radius:var(--pgn-size-border-radius-lg);padding-left:calc(var(--pgn-spacing-spacer-base) * .5);display:inline-flex}.xblock-unfolding-scenario-wrapper .scenario-stepper-tablet{border-radius:var(--pgn-size-border-radius-lg);width:100%;display:flex}.xblock-unfolding-scenario-wrapper .scenario-stepper{background-color:var(--unfolding-scenario-color-bg-main-inner);padding:var(--pgn-spacing-spacer-base);justify-content:center;align-items:center}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator{padding:calc(var(--pgn-spacing-spacer-base) * .25);height:var(--pgn-spacing-spacer-4-5);width:var(--pgn-spacing-spacer-4-5);font-size:calc(var(--pgn-typography-font-size-base) * 1.125);color:var(--unfolding-scenario-color-txt-content-inner);background-color:var(--unfolding-scenario-color-bg-emphasis-inner);border-radius:100%;justify-content:center;align-items:center;display:flex}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator.active{background-color:var(--unfolding-scenario-color-icon-default-inner);color:var(--unfolding-scenario-color-txt-interact-content-inner)}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator-separator{background-color:var(--unfolding-scenario-color-border-default-inner);width:17px;height:1px}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator-completed{font-size:calc(var(--pgn-typography-font-size-base) * 1.125);font-weight:var(--pgn-typography-headings-font-weight);margin-left:calc(var(--pgn-spacing-spacer-base) * 1.5);color:var(--unfolding-scenario-color-txt-content-inner)!important}.xblock-unfolding-scenario-wrapper .fullscreen-activity{background-color:var(--unfolding-scenario-color-interact-default-inner);flex-direction:column;display:flex;position:fixed;inset:0}.xblock-unfolding-scenario-wrapper .text-feedback-negative{color:var(--unfolding-scenario-color-txt-feedback-negative-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-negative{color:var(--unfolding-scenario-color-icon-interact-negative-inner)!important}.xblock-unfolding-scenario-wrapper .text-feedback-positive{color:var(--unfolding-scenario-color-txt-feedback-positive-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-positive{color:var(--unfolding-scenario-color-icon-interact-positive-inner)!important}.xblock-unfolding-scenario-wrapper .text-feedback-warning{color:var(--unfolding-scenario-color-txt-feedback-warning-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-warning{color:var(--unfolding-scenario-color-icon-interact-warning-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-headings{color:var(--unfolding-scenario-color-txt-interact-headings-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-accent{color:var(--unfolding-scenario-color-txt-interact-accent-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-content{color:var(--unfolding-scenario-color-txt-interact-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-content-inverse{color:var(--unfolding-scenario-color-txt-interact-content-inverse-inner)!important}.xblock-unfolding-scenario-wrapper .text-content{color:var(--unfolding-scenario-color-txt-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-sec-content{color:var(--unfolding-scenario-color-txt-sec-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-action-default{color:var(--unfolding-scenario-color-icon-action-default-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-action-sec-neutral{color:var(--unfolding-scenario-color-icon-action-sec-neutral-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-raised-emphasis{background-color:var(--unfolding-scenario-color-interact-raised-emphasis-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-raised{background-color:var(--unfolding-scenario-color-interact-raised-inner)!important}.xblock-unfolding-scenario-wrapper .bg-emphasis{background-color:var(--unfolding-scenario-color-bg-emphasis-inner)!important}.xblock-unfolding-scenario-wrapper .bg-icon-default{background-color:var(--unfolding-scenario-color-icon-default-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-default{background-color:var(--unfolding-scenario-color-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .bg-main{background-color:var(--unfolding-scenario-color-bg-main-inner)!important}", ye = (e, t, n) => {
+})), ve = ".xblock-unfolding-scenario-wrapper.us-palette-primary-navy,.us-editor .us-palette-primary-navy{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-navy,#002855);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-navy-900,#001124);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-pure-white,#fff)}.xblock-unfolding-scenario-wrapper.us-palette-primary-blue,.us-editor .us-palette-primary-blue{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-blue,#0070f0);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-blue-800,#003e84);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-pure-white,#fff)}.xblock-unfolding-scenario-wrapper.us-palette-primary-lake,.us-editor .us-palette-primary-lake{--unfolding-scenario-color-bg-main:var(--unfolding-scenario-color-background-main-lake,#46b1ef);--unfolding-scenario-color-bg-emphasis:var(--unfolding-scenario-color-lake-900,#1d4a64);--unfolding-scenario-color-text-content:var(--unfolding-scenario-color-text-main-navy,#002855)}.unfolding-scenario-container{box-sizing:border-box;max-width:var(--pgn-exemplar-xblock-container-max-width,1280px);padding:var(--pgn-exemplar-xblock-container-padding,32px);margin:0 auto}.xblock-unfolding-scenario-wrapper{--unfolding-scenario-button-border-radius-inner:var(--unfolding-scenario-button-radius,var(--pgn-size-btn-border-radius-base,0));--unfolding-scenario-text-interact-accent-inner:var(--unfolding-scenario-text-interact-accent,#2a578d);--unfolding-scenario-color-background-interactive-inner:var(--unfolding-scenario-color-background-interactive,#8cc9d1);--unfolding-scenario-color-text-interactive-inner:var(--unfolding-scenario-color-text-interactive,#2f808e);--unfolding-scenario-color-bg-emphasis-inner:var(--unfolding-scenario-color-bg-emphasis,#223e5d);--unfolding-scenario-color-bg-main-inner:var(--unfolding-scenario-color-bg-main,#1b324a);--unfolding-scenario-color-border-interact-default-inner:var(--unfolding-scenario-color-border-interact-default,#b2d8de);--unfolding-scenario-color-border-interact-emphasis-inner:var(--unfolding-scenario-color-border-interact-emphasis,#327d8a);--unfolding-scenario-color-border-sec-action-focus-inner:var(--unfolding-scenario-color-border-sec-action-focus,#0e1d2f);--unfolding-scenario-color-icon-action-sec-default-inner:var(--unfolding-scenario-color-icon-action-sec-default,#3874bc);--unfolding-scenario-color-icon-interact-default-inner:var(--unfolding-scenario-color-icon-interact-default,#327d8a);--unfolding-scenario-color-interact-default-inner:var(--unfolding-scenario-color-interact-default,#ecf5f7);--unfolding-scenario-color-interact-emphasis-inner:var(--unfolding-scenario-color-interact-emphasis,#d9ebef);--unfolding-scenario-color-interact-raised-emphasis-inner:var(--unfolding-scenario-color-interact-raised-emphasis,#327d8a);--unfolding-scenario-color-txt-interact-content-inverse-inner:var(--unfolding-scenario-color-txt-interact-content-inverse,#fff);--unfolding-scenario-color-txt-interact-content-inner:var(--unfolding-scenario-color-txt-interact-content,#223e5d);--unfolding-scenario-color-txt-interact-headings-inner:var(--unfolding-scenario-color-txt-interact-headings,#327d8a);--unfolding-scenario-color-txt-action-prim-default-inner:var(--unfolding-scenario-color-txt-action-prim-default,#fff);--unfolding-scenario-color-txt-content-inner:var(--unfolding-scenario-color-txt-content,#fff);--unfolding-scenario-color-txt-sec-content-inner:var(--unfolding-scenario-color-txt-sec-content,#223e5d);--unfolding-scenario-color-icon-action-default-inner:var(--unfolding-scenario-color-icon-action-default,#fff);--unfolding-scenario-color-border-default-inner:var(--unfolding-scenario-color-border-default,#4e657d);--unfolding-scenario-color-interact-raised-inner:var(--unfolding-scenario-color-interact-raised,#fff);--unfolding-scenario-color-icon-inverse-inner:var(--unfolding-scenario-color-icon-inverse,#fff);--unfolding-scenario-color-icon-default-inner:var(--unfolding-scenario-color-icon-default,#8cc4ce);--unfolding-scenario-color-icon-action-sec-neutral-inner:var(--unfolding-scenario-color-icon-action-sec-neutral,#1c3a5e);--unfolding-scenario-color-txt-feedback-negative-inner:var(--unfolding-scenario-color-txt-feedback-negative,#db493d);--unfolding-scenario-color-icon-interact-negative-inner:var(--unfolding-scenario-color-icon-interact-negative,#db493d);--unfolding-scenario-color-txt-feedback-positive-inner:var(--unfolding-scenario-color-txt-feedback-positive,#149418);--unfolding-scenario-color-icon-interact-positive-inner:var(--unfolding-scenario-color-icon-interact-positive,#149418);--unfolding-scenario-color-txt-feedback-warning-inner:var(--unfolding-scenario-color-txt-feedback-warning,#ffd900);--unfolding-scenario-color-icon-interact-warning-inner:var(--unfolding-scenario-color-icon-interact-warning,#ffd900)}.xblock-unfolding-scenario-wrapper .scenario-header-title{overflow-wrap:anywhere;min-width:0}.xblock-unfolding-scenario-wrapper .btn{border-radius:var(--unfolding-scenario-button-border-radius-inner)}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name{color:var(--unfolding-scenario-color-text-interactive-inner);background-color:var(--unfolding-scenario-color-interact-emphasis-inner);border-radius:var(--pgn-spacing-spacer-base);border-bottom-left-radius:0;border-color:var(--unfolding-scenario-color-border-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name h5{color:var(--unfolding-scenario-color-text-interactive-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name .border-right{border-color:var(--unfolding-scenario-color-border-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .scenario-intro .scenario-name .pgn__icon{color:var(--unfolding-scenario-color-interact-raised-emphasis-inner);zoom:2}.xblock-unfolding-scenario-wrapper .scenario-option-btn{min-height:calc(var(--pgn-typography-line-height-base) * var(--pgn-typography-font-size-base) * 3 + var(--pgn-spacing-spacer-base) * 2);border-radius:var(--pgn-size-border-radius-sm);margin-bottom:var(--pgn-spacing-spacer-base);border:0;justify-content:flex-start;align-items:center;padding:0;display:flex;overflow:hidden}.xblock-unfolding-scenario-wrapper .scenario-option-btn.pre-selected{outline:2px solid var(--unfolding-scenario-color-border-interact-emphasis-inner)}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow{flex:0 0 calc(var(--pgn-spacing-spacer-base,16px) * 3);background-image:linear-gradient(var(--unfolding-scenario-color-interact-raised-emphasis-inner), var(--unfolding-scenario-color-interact-raised-emphasis-inner));background-position:100%;background-repeat:no-repeat;background-size:10px 100%;justify-content:center;align-self:stretch;align-items:center;display:flex}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow .pgn__icon{visibility:hidden;color:var(--unfolding-scenario-color-icon-inverse-inner)}.xblock-unfolding-scenario-wrapper .scenario-option-btn:hover .hover-arrow,.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible .hover-arrow,.xblock-unfolding-scenario-wrapper .scenario-option-btn.active .hover-arrow{background-size:100% 100%}.xblock-unfolding-scenario-wrapper .scenario-option-btn:hover .hover-arrow .pgn__icon,.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible .hover-arrow .pgn__icon,.xblock-unfolding-scenario-wrapper .scenario-option-btn.active .hover-arrow .pgn__icon{visibility:visible}.xblock-unfolding-scenario-wrapper .scenario-option-btn:focus-visible{outline:2px solid var(--unfolding-scenario-color-border-sec-action-focus-inner);outline-offset:2px}@media (hover:none){.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow{background-size:100% 100%}.xblock-unfolding-scenario-wrapper .scenario-option-btn .hover-arrow .pgn__icon{visibility:visible}}.xblock-unfolding-scenario-wrapper .arrow-bubble{background-color:var(--unfolding-scenario-color-interact-emphasis-inner);color:var(--unfolding-scenario-color-icon-interact-default-inner);border:1px solid var(--unfolding-scenario-color-border-interact-default-inner);border-radius:var(--pgn-spacing-spacer-base);padding:calc(var(--pgn-spacing-spacer-base) * .5);border-bottom-left-radius:0;display:inline-block}.xblock-unfolding-scenario-wrapper .options-pane{min-height:100%;transition:left .5s}@media (prefers-reduced-motion:reduce){.xblock-unfolding-scenario-wrapper .options-pane{transition:unset}}.xblock-unfolding-scenario-wrapper .options-pane-1{left:0%}.xblock-unfolding-scenario-wrapper .options-pane-2{left:50%}.xblock-unfolding-scenario-wrapper .options-pane-3{left:100%}.xblock-unfolding-scenario-wrapper .active.options-pane-1{left:-50%}.xblock-unfolding-scenario-wrapper .active.options-pane-2{left:0%}.xblock-unfolding-scenario-wrapper .active.options-pane-3{left:50%}.xblock-unfolding-scenario-wrapper .tablet-options-pane{min-height:100%;transition:left .5s}@media (prefers-reduced-motion:reduce){.xblock-unfolding-scenario-wrapper .tablet-options-pane{transition:unset}}.xblock-unfolding-scenario-wrapper .tablet-options-pane-1{left:0%}.xblock-unfolding-scenario-wrapper .tablet-options-pane-2{border-left:var(--pgn-spacing-spacer-3) solid var(--unfolding-scenario-color-interact-default-inner);left:100%}.xblock-unfolding-scenario-wrapper .active.tablet-options-pane-1{left:-100%}.xblock-unfolding-scenario-wrapper .active.tablet-options-pane-2{left:0%}.xblock-unfolding-scenario-wrapper .mobile-options-pane{background-color:var(--unfolding-scenario-color-interact-default-inner);width:100%;height:100%;overflow:scroll}.xblock-unfolding-scenario-wrapper .mobile-options-pane .mobile-options-pane-inner{padding:calc(var(--pgn-spacing-spacer-base) * 1.5);flex-direction:column;min-height:100%;display:flex}.xblock-unfolding-scenario-wrapper .option-feedback-wrapper{z-index:var(--pgn-elevation-zindex-fixed);border-left:var(--pgn-spacing-spacer-4) solid var(--unfolding-scenario-color-interact-default-inner);background-color:var(--unfolding-scenario-color-interact-raised-inner);width:100%;height:100%;position:fixed;inset:0;overflow:scroll}.xblock-unfolding-scenario-wrapper .option-feedback-wrapper .option-feedback-wrapper-inner{width:100%;min-height:100%;padding:calc(var(--pgn-spacing-spacer-base) * 1.5);flex-direction:column;justify-content:center;display:flex;position:relative}.xblock-unfolding-scenario-wrapper .outcome-option-row+.outcome-option-row{margin-top:var(--pgn-spacing-spacer-4);padding-top:var(--pgn-spacing-spacer-4);border-top:1px solid var(--unfolding-scenario-color-border-interact-default-inner)}.xblock-unfolding-scenario-wrapper .scenario-stepper-desktop{border-bottom-right-radius:var(--pgn-size-border-radius-lg);border-bottom-left-radius:var(--pgn-size-border-radius-lg);padding-left:calc(var(--pgn-spacing-spacer-base) * .5);display:inline-flex}.xblock-unfolding-scenario-wrapper .scenario-stepper-tablet{border-radius:var(--pgn-size-border-radius-lg);width:100%;display:flex}.xblock-unfolding-scenario-wrapper .scenario-stepper{background-color:var(--unfolding-scenario-color-bg-main-inner);padding:var(--pgn-spacing-spacer-base);justify-content:center;align-items:center}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator{padding:calc(var(--pgn-spacing-spacer-base) * .25);height:var(--pgn-spacing-spacer-4-5);width:var(--pgn-spacing-spacer-4-5);font-size:calc(var(--pgn-typography-font-size-base) * 1.125);color:var(--unfolding-scenario-color-txt-content-inner);background-color:var(--unfolding-scenario-color-bg-emphasis-inner);border-radius:100%;justify-content:center;align-items:center;display:flex}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator.active{background-color:var(--unfolding-scenario-color-icon-default-inner);color:var(--unfolding-scenario-color-txt-interact-content-inner)}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator-separator{background-color:var(--unfolding-scenario-color-border-default-inner);width:17px;height:1px}.xblock-unfolding-scenario-wrapper .scenario-stepper .step-indicator-completed{font-size:calc(var(--pgn-typography-font-size-base) * 1.125);font-weight:var(--pgn-typography-headings-font-weight);margin-left:calc(var(--pgn-spacing-spacer-base) * 1.5);color:var(--unfolding-scenario-color-txt-content-inner)!important}.xblock-unfolding-scenario-wrapper .fullscreen-activity{background-color:var(--unfolding-scenario-color-interact-default-inner);flex-direction:column;display:flex;position:fixed;inset:0}.xblock-unfolding-scenario-wrapper .text-feedback-negative{color:var(--unfolding-scenario-color-txt-feedback-negative-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-negative{color:var(--unfolding-scenario-color-icon-interact-negative-inner)!important}.xblock-unfolding-scenario-wrapper .text-feedback-positive{color:var(--unfolding-scenario-color-txt-feedback-positive-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-positive{color:var(--unfolding-scenario-color-icon-interact-positive-inner)!important}.xblock-unfolding-scenario-wrapper .text-feedback-warning{color:var(--unfolding-scenario-color-txt-feedback-warning-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-interact-warning{color:var(--unfolding-scenario-color-icon-interact-warning-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-headings{color:var(--unfolding-scenario-color-txt-interact-headings-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-accent{color:var(--unfolding-scenario-color-txt-interact-accent-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-content{color:var(--unfolding-scenario-color-txt-interact-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-interact-content-inverse{color:var(--unfolding-scenario-color-txt-interact-content-inverse-inner)!important}.xblock-unfolding-scenario-wrapper .text-content{color:var(--unfolding-scenario-color-txt-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-sec-content{color:var(--unfolding-scenario-color-txt-sec-content-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-action-default{color:var(--unfolding-scenario-color-icon-action-default-inner)!important}.xblock-unfolding-scenario-wrapper .text-icon-action-sec-neutral{color:var(--unfolding-scenario-color-icon-action-sec-neutral-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-raised-emphasis{background-color:var(--unfolding-scenario-color-interact-raised-emphasis-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-raised{background-color:var(--unfolding-scenario-color-interact-raised-inner)!important}.xblock-unfolding-scenario-wrapper .bg-emphasis{background-color:var(--unfolding-scenario-color-bg-emphasis-inner)!important}.xblock-unfolding-scenario-wrapper .bg-icon-default{background-color:var(--unfolding-scenario-color-icon-default-inner)!important}.xblock-unfolding-scenario-wrapper .bg-interact-default{background-color:var(--unfolding-scenario-color-interact-default-inner)!important}.xblock-unfolding-scenario-wrapper .bg-main{background-color:var(--unfolding-scenario-color-bg-main-inner)!important}", ye = (e, t, n) => {
 	let r = y(t), i = r.getAttribute("data-usage-id") ?? "";
 	u({
 		runtime: e,
