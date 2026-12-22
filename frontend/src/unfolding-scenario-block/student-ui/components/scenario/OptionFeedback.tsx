@@ -8,7 +8,7 @@ import {
   Icon,
   IconButton,
   Sticky,
-  useWindowSize,
+  useMediaQuery,
 } from '@openedx/paragon';
 import {
   Cancel,
@@ -33,9 +33,7 @@ export const OptionFeedback = ({
   onContinue,
   onReturn,
 }: OptionFeedbackProps) => {
-  const windowSize = useWindowSize();
-  const width = windowSize.width || window.innerWidth;
-  const isMobile = width < breakpoints.extraSmall.maxWidth!;
+  const isMobile = useMediaQuery({ maxWidth: breakpoints.extraSmall.maxWidth });
   return (
     <div className="option-feedback-wrapper">
       <div className="option-feedback-wrapper-inner">
