@@ -1,5 +1,5 @@
 import { breakpoints, useMediaQuery } from '@openedx/paragon';
-import { Button, Icon } from '@openedx/paragon';
+import { Button } from '@openedx/paragon';
 import {
   type InteractionType,
   type Outcome,
@@ -29,6 +29,27 @@ export const OutcomeComponent = ({
 }: OutcomeProps) => {
   const isMobile = useMediaQuery({ maxWidth: breakpoints.extraSmall.maxWidth });
 
+  const actions = (
+    <div className="outcome-actions">
+      <Button
+        variant="outline-primary"
+        iconAfter={Replay}
+        className={isMobile ? 'w-100' : ''}
+        onClick={onRestart}
+      >
+        Restart
+      </Button>
+      <Button
+        variant="primary"
+        iconAfter={Close}
+        className={isMobile ? 'w-100' : ''}
+        onClick={onExit}
+      >
+        Exit
+      </Button>
+    </div>
+  );
+
   return (
     <div className="d-flex flex-grow-1 flex-wrap mh-100 overflow-auto">
       <div
@@ -55,30 +76,14 @@ export const OutcomeComponent = ({
         className="d-flex flex-column"
         style={{
           flex: `0 0 ${isMobile ? '100%' : '40%'}`,
-          backgroundImage: `linear-gradient(to bottom, transparent 60%, #FFF), url("${imageURL}")`,
+          backgroundImage: `url("${imageURL}")`,
           backgroundSize: 'cover',
           minHeight: '10rem',
         }}
       >
-        <div className="fixed-bottom align-content-end text-right p-3 m-3">
-          <Button
-            variant="outline-primary"
-            className={`${isMobile ? 'w-100 mb-3' : ''}`}
-            onClick={onRestart}
-            block={isMobile}
-          >
-            Restart <Icon src={Replay} />
-          </Button>
-          <Button
-            variant="primary"
-            className={`${isMobile ? 'w-100' : 'ml-3'}`}
-            onClick={onExit}
-            block={isMobile}
-          >
-            Exit <Icon src={Close} />
-          </Button>
-        </div>
+        {!isMobile && actions}
       </div>
+      {isMobile && actions}
     </div>
   );
 };
