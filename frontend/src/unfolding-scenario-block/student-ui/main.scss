@@ -32,7 +32,15 @@
   }
 
   .btn {
+    min-width: var(--unfolding-scenario-button-min-width);
+    padding: var(--unfolding-scenario-button-padding-y)
+      var(--unfolding-scenario-button-padding-x);
     border-radius: var(--unfolding-scenario-button-border-radius);
+    // Paragon calculates the focus ring from its own button radius, not from the block's.
+    --pgn-size-btn-focus-border-radius-base: calc(
+      var(--unfolding-scenario-button-border-radius) +
+        var(--pgn-spacing-btn-focus-border-gap)
+    );
   }
 
   // The first intro screen
@@ -250,6 +258,17 @@
     padding-top: var(--pgn-spacing-spacer-4);
     border-top: 1px solid
       var(--unfolding-scenario-color-border-interact-default);
+  }
+
+  // Restart and Exit on the outcome page. The fade keeps the transparent Restart button readable.
+  .outcome-actions {
+    gap: var(--pgn-spacing-spacer-3);
+    background-image: linear-gradient(
+      to bottom,
+      transparent,
+      var(--unfolding-scenario-color-interact-default)
+        var(--pgn-spacing-spacer-6)
+    );
   }
 
   // decorative component that displays the number sequence of scenarios and indicates which scenario is active
