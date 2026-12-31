@@ -1,7 +1,9 @@
 import json
+from io import BytesIO
 from typing import Literal
 
 import pytest
+from pydantic import ValidationError
 from webob import Request
 from xblock.exceptions import JsonHandlerError
 from xblock.field_data import DictFieldData
@@ -9,6 +11,7 @@ from xblock.fields import ScopeIds
 from xblock.test.toy_runtime import ToyRuntime
 
 from ideas_overview_block import IdeasOverviewBlock
+from ideas_overview_block.types import Content
 
 
 def make_request(
@@ -224,3 +227,63 @@ def test_index_dictionary_malformed_content():
     result = block.index_dictionary()
 
     assert result["content"]["ideas_overview_content"] == ""
+
+
+def export_and_import(block: IdeasOverviewBlock) -> IdeasOverviewBlock:
+    """Export a block to OLX and import it back, as a course round-trip does."""
+    block.save()
+    output = BytesIO()
+    block.runtime.export_to_xml(block, output)
+    usage_id = block.runtime.parse_xml_string(output.getvalue())
+    return block.runtime.get_block(usage_id)
+
+
+def make_exportable_block(**fields) -> IdeasOverviewBlock:
+    """Build a block whose type name matches its entry point, so it can be imported."""
+    return IdeasOverviewBlock(
+        ToyRuntime(),
+        scope_ids=ScopeIds("user", "ideas_overview", "definition", "usage"),
+        field_data=DictFieldData(data=fields),
+    )
+
+
+def test_course_round_trip_keeps_edited_block():
+    """An edited block survives a course export and import unchanged."""
+    content = Content(
+        header='<p><strong>Educación & evaluación</strong> "clave"</p>',
+        footer="<p>Consider these.</p>",
+        ideas=[{"title": 'Q&A: "why"', "points": ["<em>First:</em> qué & cómo 🎉"]}],
+    ).model_dump()
+    block = make_exportable_block(
+        display_name="My ideas", content=content, background_color="#AABBCC"
+    )
+
+    imported = export_and_import(block)
+
+    assert imported.content == content
+    assert imported.display_name == "My ideas"
+    assert imported.background_color == "#AABBCC"
+
+
+def test_course_round_trip_keeps_unedited_block():
+    """A block that was never edited can also be exported and imported."""
+    block = make_exportable_block()
+
+    imported = export_and_import(block)
+
+    assert imported.content == IdeasOverviewBlock.content.default
+
+
+@pytest.mark.parametrize("text", ["{not json", '{"a": 1}'])
+def test_import_rejects_invalid_content(text):
+    """Invalid content in the OLX raises instead of being replaced by the default."""
+    with pytest.raises(ValidationError):
+        ToyRuntime().parse_xml_string(f"<ideas_overview>{text}</ideas_overview>")
+
+
+def test_export_rejects_invalid_content():
+    """Invalid content is never written to the OLX."""
+    block = make_exportable_block(content={"a": 1})
+
+    with pytest.raises(ValidationError):
+        block.runtime.export_to_xml(block, BytesIO())
